@@ -37,7 +37,7 @@ Note that any macro that doesn't have an associated github repository may be out
 Flintwyrm & Wrmling put together an amazing package of modules that can be used to apply effects to units with conditions applied to them.
 You can find a download [here](https://cdn.discordapp.com/attachments/760966283545673730/774863160258592798/Lancer_VTT_Condition_FX_0.0.3), but be sure to check the Discord channel's pins as there may be a newer version available
 
-To use them you must have **The Furnace + Token Magic **modules installed. Second you will need **Adventure Importer / Exporter **module to import this Packet into your game. 
+To use them you must have **The Furnace + Token Magic** modules installed. Second you will need **Adventure Importer / Exporter** module to import this Packet into your game. 
 
 Download this packet, go into your world (make sure all of these modules are active) and then go to Game Settings > Configure Setting > Module Setting > Adventure Importer / Exporter > Import Adventure. 
 
