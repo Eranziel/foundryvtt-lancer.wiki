@@ -29,6 +29,7 @@ All of these can be found in Foundry's Module Browser
   * Note: May have trouble with mechs size >1
 * The Furnace - a lot of modules require this to work so I just put it in there. it is specifically for macros and other quality of life improvements with the drawing tools
 * Turn Marker - mark the current character's turns token.
+* Combat Tracker Effect Icon Tooltips - shows a tooltip when hovering over an effect icon in the combat tracker.
 
 # Other
 ## Macros
