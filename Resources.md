@@ -39,7 +39,7 @@ Download this packet, go into your world (make sure all of these modules are act
 Now these Macros will appear as a Compendium Folder under Macros
 ### Vlad Combat Drill
 Thanks to WHITESPINE for putting this together.
-To use, make a new macro, set it to type "Script", then copy paste the contents of [this file](https://cdn.discordapp.com/attachments/760966283545673730/763549059121283112/drill.js)in. Then simply activate the macro to compute damage (it prompts for more info)
+To use, make a new macro, set it to type "Script", then copy paste the contents of [this file](https://cdn.discordapp.com/attachments/760966283545673730/763549059121283112/drill.js) in. Then simply activate the macro to compute damage (it prompts for more info)
 
 ## Foundry Setup
 Need to install Foundry quickly? Bolts put together a neat script [here](https://gist.github.com/BoltsJ/02216f0f779a510f09625d428af76987)!
