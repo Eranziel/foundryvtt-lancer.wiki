@@ -1,5 +1,6 @@
 # Modules
 Below are modules that are highly recommended to enhance your Lancer experience. Note that we can't _guarantee_ compatibility, but anything here has been used by someone playing Lancer at one point.
+
 This is based off a list Flintwyrm put together in [PilotNET](https://discord.gg/DWv5xYZRvf), with a few additions.
 ## Highly recommended
 Modules that you should really be using
@@ -34,11 +35,16 @@ Note that any macro that doesn't have an associated github repository may be out
 ### Condition Macros
 Flintwyrm & Wrmling put together an amazing package of modules that can be used to apply effects to units with conditions applied to them.
 You can find a download [here](https://cdn.discordapp.com/attachments/760966283545673730/773778387075334181/Lancer_VTT_Condition_FX_0.0.2), but be sure to check the Discord channel's pins as there may be a newer version available
+
 To use them you must have **The Furnace + Token Magic **modules installed. Second you will need **Adventure Importer / Exporter **module to import this Packet into your game. 
+
 Download this packet, go into your world (make sure all of these modules are active) and then go to Game Settings > Configure Setting > Module Setting > Adventure Importer / Exporter > Import Adventure. 
+
 Now these Macros will appear as a Compendium Folder under Macros
+
 ### Vlad Combat Drill
 Thanks to WHITESPINE for putting this together.
+
 To use, make a new macro, set it to type "Script", then copy paste the contents of [this file](https://cdn.discordapp.com/attachments/760966283545673730/763549059121283112/drill.js) in. Then simply activate the macro to compute damage (it prompts for more info)
 
 ## Foundry Setup
