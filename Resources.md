@@ -26,6 +26,7 @@ All of these can be found in Foundry's Module Browser
 * Permission Viewer - for easier Permission change on actors and items 
 * Roof & Overhead Tiles - to put roofs above your map that disappear automatically
 * Show Drag Distance - so you dont have to pull out the ruler tool.
+  * Note: May have trouble with mechs size >1
 * The Furnace - a lot of modules require this to work so I just put it in there. it is specifically for macros and other quality of life improvements with the drawing tools
 * Turn Marker - mark the current character's turns token.
 
