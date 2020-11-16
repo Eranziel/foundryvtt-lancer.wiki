@@ -11,6 +11,8 @@ Modules that you should really be using
 
 ## Other recommendations
 All of these can be found in Foundry's Module Browser
+* Token Action HUD - Take most actions without needing to open your Pilot's sheet! Now with dedicated LANCER support.
+* Token Tooltip Alt - Want to get E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
 * Wall Height - for messing with line of sight.
 * Less Fog - so Fog of war is not just black and players can see explored area in the map.
 * About Face - to indicate the direction a token is look in and to rotate a token in place.
