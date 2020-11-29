@@ -1,18 +1,23 @@
 # Modules
 Below are modules that are highly recommended to enhance your Lancer experience. Note that we can't _guarantee_ compatibility, but anything here has been used by someone playing Lancer at one point.
 
+Unless otherwise listed, these should be available using the Foundry module browser
+
 This is based off a list Flintwyrm put together in [PilotNET](https://discord.gg/DWv5xYZRvf), with a few additions.
 ## Highly recommended
 Modules that you should really be using
-* [Lancer Conditions](https://github.com/Eranziel/lancer-conditions) - Adds a variety of token status icons, graphics thanks to Cancermantis and Hayley on [PilotNET](https://discord.gg/DWv5xYZRvf)
+* [Lancer Conditions](https://github.com/Eranziel/lancer-conditions) - Adds a variety of token status icons, graphics thanks to Cancermantis and Hayley on [PilotNET](https://discord.gg/DWv5xYZRvf). Must be installed from Github
 * [Hex Token Size Support](https://foundryvtt.com/packages/hex-size-support/) - Makes Foundry's support for size >1 mechs _vastly_ better
 * [Lancer Initiative](https://github.com/BoltsJ/lancer-initiative) - Reworks Foundry's initiative to work more like you'd expect in Lancer
 * [Status Icon Counter](https://foundryvtt.com/packages/statuscounter/) - to add numbers to status icons. Want to apply multiple stacks of burn? Here's how!
 
 ## Other recommendations
-All of these can be found in Foundry's Module Browser
+* Bar Brawl - Customize your token's bars to your heart's content!
+* PopOut! - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
 * Token Action HUD - Take most actions without needing to open your Pilot's sheet! Now with dedicated LANCER support.
 * Token Tooltip Alt - Want to get E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
+* Token Hotbar - Have a macro hotbar that swaps based on the highlighted token.
+* T is for Target - Target tokens by just hovering & pressing T
 * Wall Height - for messing with line of sight.
 * Less Fog - so Fog of war is not just black and players can see explored area in the map.
 * About Face - to indicate the direction a token is look in and to rotate a token in place.
@@ -21,7 +26,8 @@ All of these can be found in Foundry's Module Browser
 * Dice Tray - to have buttons to roll dice instead of typing a function
 * Drag Upload - so you can drag and drop images straight from your desk top to Foundry
 * Dice So Nice! - so you have 3d Dice that Roll on the screen
-* Ernie's Mothern UI - is nice. Combine this with Tidy UI
+* Combat Numbers - Minor visual improvement. Pops up little numbers when units take damage
+* Ernie's Modern UI - is nice. Combine this with Tidy UI
 * FX Master - for weather and filter Effects
 * Mount Up - allows tokes to carry or be carried by other tokens ( this is good for grappling XD)
 * Parallaxia - for cool moving background stuff 
