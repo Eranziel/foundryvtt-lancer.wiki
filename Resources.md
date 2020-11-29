@@ -19,6 +19,7 @@ Modules that you should really be using
 * Token Hotbar - Have a macro hotbar that swaps based on the highlighted token.
 * T is for Target - Target tokens by just hovering & pressing T
 * Wall Height - for messing with line of sight.
+* Cycle Token Stack - Have a bunch of tokens overlapping each other? Just keep clicking to get to the next one!
 * Less Fog - so Fog of war is not just black and players can see explored area in the map.
 * About Face - to indicate the direction a token is look in and to rotate a token in place.
 * Arms Reach - so players can only open door if their token is adjacent to the door.
