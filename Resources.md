@@ -63,5 +63,13 @@ A custom macro to repair all selected tokens.
 
 Code is available [on PilotNET here](https://discordapp.com/channels/426286410496999425/760966283545673730/777742512391192617)
 
+### Template Macros 
+A pack to place your choice of AOE templates
+Requires the use of [Adventure Import/export](https://github.com/cstadther/adventure-import-export)
+Code available [here](https://cdn.discordapp.com/attachments/760966283545673730/778471092599259176/Set_Lancer_Template_Macros_0.0.2)
+
+### Structure/Overheat Macros
+Available [here](https://gist.github.com/BoltsJ/33cb0d6a442f31eb3f5e46739bf35ada)
+
 ## Foundry Setup
 Need to install Foundry quickly? Bolts put together a neat script [here](https://gist.github.com/BoltsJ/02216f0f779a510f09625d428af76987) for Debian-based Linux servers!
