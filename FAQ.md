@@ -14,3 +14,14 @@ Use the [Hex Size Support](https://foundryvtt.com/packages/hex-size-support/) mo
 [Then see this GIF for hex setup and token assignment](https://gfycat.com/uncommonneglectedarcherfish)
 
 More details can be found on [the HSS page](https://github.com/Ourobor/Hex-Size-Support)
+
+## I want to use complex maps with multiple levels
+
+Two great modules for that that do slightly different things:
+
+ - [Multilevel Tokens](https://github.com/grandseiken/foundryvtt-multilevel-tokens)
+ - [Roof and Overhead Tiles](https://foundryvtt.com/packages/roofs/)
+
+## Where's all my data to build NPCs and players?
+
+See [here](https://github.com/Eranziel/foundryvtt-lancer#lancer-compendium-manager-aka-lcp-importer)
