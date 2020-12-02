@@ -2,7 +2,7 @@
 
 ## How do I set up an NPC?
 
-![NPC Setup](https://thumbs.gfycat.com/CandidHalfAnemoneshrimp-mobile.mp4)
+[See the GIF here](https://thumbs.gfycat.com/CandidHalfAnemoneshrimp-mobile.mp4)
 
 ## How do I set up hexes?
 
