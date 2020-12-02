@@ -25,3 +25,7 @@ Two great modules for that that do slightly different things:
 ## Where's all my data to build NPCs and players?
 
 See [here](https://github.com/Eranziel/foundryvtt-lancer#lancer-compendium-manager-aka-lcp-importer)
+
+## How do I do [insert basic thing]
+
+Probably worth checking out the [Foundry Knowledge Base](https://foundryvtt.com/kb/)
