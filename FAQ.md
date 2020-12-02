@@ -12,3 +12,5 @@ Use the [Hex Size Support](https://foundryvtt.com/packages/hex-size-support/) mo
 ![](https://cdn.discordapp.com/attachments/760966283545673730/783745696703578142/unknown.png)
 
 [Then see this GIF for hex setup and token assignment](https://gfycat.com/uncommonneglectedarcherfish)
+
+More details can be found on [the HSS page](https://github.com/Ourobor/Hex-Size-Support)
