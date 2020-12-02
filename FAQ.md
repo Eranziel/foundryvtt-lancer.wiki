@@ -10,3 +10,7 @@ Use the [Hex Size Support](https://foundryvtt.com/packages/hex-size-support/) mo
 
 ![](https://cdn.discordapp.com/attachments/760966283545673730/783745399764025364/Screenshot_621.png)
 ![](https://cdn.discordapp.com/attachments/760966283545673730/783745696703578142/unknown.png)
+
+Then use this button to set up your token. Make sure you assign it as your actor's prototype token:
+
+![](https://cdn.discordapp.com/attachments/760966283545673730/783744972376637480/Screenshot_620.png)
