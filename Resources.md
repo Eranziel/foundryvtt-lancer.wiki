@@ -66,7 +66,9 @@ Code is available [on PilotNET here](https://discordapp.com/channels/42628641049
 
 ### Template Macros 
 A pack to place your choice of AOE templates
+
 Requires the use of [Adventure Import/export](https://github.com/cstadther/adventure-import-export)
+
 Code available [here](https://cdn.discordapp.com/attachments/760966283545673730/780565243679473674/Lancer_VTT_Condition_FX_0.0.3)
 
 ### Structure/Overheat Macros
