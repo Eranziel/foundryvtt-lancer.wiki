@@ -74,7 +74,7 @@ Code available [here](https://cdn.discordapp.com/attachments/760966283545673730/
 ### Structure/Stress Macros
 Available [here](https://gist.github.com/BoltsJ/33cb0d6a442f31eb3f5e46739bf35ada).
 
-Import the tables by creating a blank table then right click -> import the text from each file. The JS files are imported by creating a new macro and copy/pasting the code in. You can also see the (installation guide here)[https://cdn.discordapp.com/attachments/760966283545673730/784949804886261760/overheatMacro.gif]
+Import the tables by creating a blank table then right click -> import the text from each file. The JS files are imported by creating a new macro and copy/pasting the code in. You can also see the [installation guide here](https://cdn.discordapp.com/attachments/760966283545673730/784949804886261760/overheatMacro.gif)
 
 Once both are completed you should be able to use the macro to roll on the tables!
 
