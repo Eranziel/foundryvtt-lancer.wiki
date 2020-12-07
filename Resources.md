@@ -8,7 +8,7 @@ This is based off a list Flintwyrm put together in [PilotNET](https://discord.gg
 Modules that you should really be using
 * [Lancer Conditions](https://github.com/Eranziel/lancer-conditions) - Adds a variety of token status icons, graphics thanks to Cancermantis and Hayley on [PilotNET](https://discord.gg/DWv5xYZRvf). Must be installed from Github
 * [Hex Token Size Support](https://foundryvtt.com/packages/hex-size-support/) - Makes Foundry's support for size >1 mechs _vastly_ better
-* [Lancer Initiative](https://github.com/BoltsJ/lancer-initiative) - Reworks Foundry's initiative to work more like you'd expect in Lancer
+* [Lancer Initiative](https://foundryvtt.com/packages/lancer-initiative/) - Reworks Foundry's initiative to work more like you'd expect in Lancer
 * [Status Icon Counter](https://foundryvtt.com/packages/statuscounter/) - to add numbers to status icons. Want to apply multiple stacks of burn? Here's how!
 
 ## Other recommendations
