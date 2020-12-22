@@ -1,5 +1,15 @@
 # FAQ from Discord
 
+## How do I get started?
+
+Check out [PilotNET](https://discord.gg/drxVfR3vDn)'s pins in #lancer-vtt, it has a bunch of random guides.
+
+Check out the [resources wiki](https://github.com/Eranziel/foundryvtt-lancer/wiki/Resources) for recommended modules and macros
+
+We recommend [Encounter Library](https://www.youtube.com/c/EncounterLibrary/playlists) for a non-Lancer guide to Foundry if you want to learn about everything it can do.
+
+My recommendation: Just make a throwaway world, open it up, and start messing around. We tried to make it as intuitive to use as possible so you should be able to figure out the Lancer-specific stuff. You can always got to [PilotNET](https://discord.gg/drxVfR3vDn) with any questions you may have!
+
 ## How do I set up an NPC?
 
 [See the GIF here](https://thumbs.gfycat.com/CandidHalfAnemoneshrimp-mobile.mp4)
