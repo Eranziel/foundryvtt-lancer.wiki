@@ -64,19 +64,5 @@ A custom macro to repair all selected tokens.
 
 Code is available [on PilotNET here](https://discordapp.com/channels/426286410496999425/760966283545673730/777742512391192617)
 
-### Template Macros 
-A pack to place your choice of AOE templates
-
-Requires the use of [Adventure Import/export](https://github.com/cstadther/adventure-import-export)
-
-Code available [here](https://cdn.discordapp.com/attachments/760966283545673730/780565243679473674/Lancer_VTT_Condition_FX_0.0.3)
-
-### Structure/Stress Macros
-Available [here](https://gist.github.com/BoltsJ/33cb0d6a442f31eb3f5e46739bf35ada).
-
-Import the tables by creating a blank table then right click -> import the text from each file. The JS files are imported by creating a new macro and copy/pasting the code in. You can also see the [installation guide here](https://cdn.discordapp.com/attachments/760966283545673730/784949804886261760/overheatMacro.gif)
-
-Once both are completed you should be able to use the macro to roll on the tables!
-
 ## Foundry Setup
 Need to install Foundry quickly? Bolts put together a neat script [here](https://gist.github.com/BoltsJ/02216f0f779a510f09625d428af76987) for Debian-based Linux servers!
