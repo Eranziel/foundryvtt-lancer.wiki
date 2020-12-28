@@ -45,6 +45,9 @@ Modules that you should really be using
 ## Macros
 Note that any macro that doesn't have an associated github repository may be outdated. Any updates will be pinned in [PilotNET](https://discord.gg/DWv5xYZRvf).
 ### Condition Macros
+
+**You need the FX Master, Furnace, and Token Magic Effects modules installed to use this**
+
 Flintwyrm & Wrmling put together an amazing package of modules that can be used to apply effects to units with conditions applied to them.
 You can find a download [here](https://cdn.discordapp.com/attachments/760966283545673730/774863160258592798/Lancer_VTT_Condition_FX_0.0.3), but be sure to check the Discord channel's pins as there may be a newer version available
 
