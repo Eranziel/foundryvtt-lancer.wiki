@@ -17,6 +17,7 @@ Modules that you should really be using
 * PopOut! - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
 * Token Action HUD - Take most actions without needing to open your Pilot's sheet! Now with dedicated LANCER support.
 * Token Tooltip Alt - Want to get E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
+ * We have a sample setup [here](https://cdn.discordapp.com/attachments/760966283545673730/787410977947779092/tta.json)
 * Token Hotbar - Have a macro hotbar that swaps based on the highlighted token.
 * T is for Target - Target tokens by just hovering & pressing T
 * Wall Height - for messing with line of sight.
