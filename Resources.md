@@ -12,6 +12,7 @@ Modules that you should really be using
 * [Status Icon Counter](https://foundryvtt.com/packages/statuscounter/) - to add numbers to status icons. Want to apply multiple stacks of burn? Here's how!
 
 ## Other recommendations
+* [Adventure Log](https://foundryvtt.com/packages/adventure-log/) - Use templated journals for fancy mission logs. Developed for Lancer, but works anywhere.
 * [Sensor-Sight](https://github.com/BoltsJ/sensor-sight) - Show tokens within sensors of your mech easily. **Requires manual installation**
 * Bar Brawl - Customize your token's bars to your heart's content!
 * PopOut! - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
