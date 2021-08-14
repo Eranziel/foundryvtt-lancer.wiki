@@ -1,5 +1,15 @@
 # FAQ from Discord
 
+## What is the state of Lancer for Foundry 0.8.x?
+
+:rotating_light: **PSA: ALWAYS BACKUP YOUR FOUNDRY DATA BEFORE UPDATING ANYTHING** :rotating_light: 
+
+- Current stable release of Lancer is 0.1.20, which is compatible with Foundry 0.7.10. It still requires old-style LCPs (check the pins in #lancer-vtt on [PilotNET](https://discord.gg/drxVfR3vDn)), but otherwise is stable and usable. 0.1.20 will not work on Foundry 0.8.x.
+- Lancer 0.9.x is a beta version which does support Foundry 0.8.x. However, running 0.9.x on an existing world created in 0.1.20 will break all of your actors, so don't do that! It can be installed using this manifest URL: https://raw.githubusercontent.com/Eranziel/foundryvtt-lancer/beta-release/src/system.json. It uses current-version LCPs, has more automation than 0.1.20, and is otherwise at feature-parity with the stable release. 
+- **TLDR and our recommendations**: if you are running an existing Lancer world, stay on Foundry 0.7.10/Lancer 0.1.20. If you are starting new (or feel like rebuilding your world from scratch), use Foundry 0.8.x and install Lancer 0.9.x (see above for manifest URL).
+
+Rest assured that we are working on releasing a version which is both compatible with Foundry 0.8.x and backwards compatible with old Lancer worlds. The last remaining challenge is that due to the radical changes to the Lancer system (unrelated to Foundry's update) the migration logic for 0.1.x -> 0.9.x is extensive and complicated.
+
 ## How do I get started?
 
 Check out [PilotNET](https://discord.gg/drxVfR3vDn)'s pins in #lancer-vtt, it has a bunch of random guides.
