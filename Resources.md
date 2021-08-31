@@ -18,7 +18,6 @@ In alphabetical order, not merit-based.
 Should be compatible with each other and the system as of last time of page edit.
 
 * [Adventure Log](https://foundryvtt.com/packages/adventure-log/) - Use templated journals for fancy mission logs. Developed for Lancer, but works anywhere.
-* About Face - to indicate the direction a token is look in and to rotate a token in place.
 * Arms Reach - so players can only open door if their token is adjacent to the door.
 * Bar Brawl - Customize your token's bars to your heart's content!
 * Combat Numbers - Minor visual improvement. Pops up little numbers when units take damage
@@ -32,14 +31,12 @@ Should be compatible with each other and the system as of last time of page edit
 * Drag Upload - so you can drag and drop images straight from your desk top to Foundry
 * Ernie's Modern UI - is nice. Combine this with Tidy UI
 * FX Master - for weather and filter Effects
-* Input Expressions - Just set your HP to -1 and have it calculate for you!
 * Less Fog - so Fog of war is not just black and players can see explored area in the map.
 * Mount Up - allows tokes to carry or be carried by other tokens ( this is good for grappling XD)
 * Parallaxia - for cool moving background stuff 
 * Permission Viewer - for easier Permission change on actors and items 
 * Pings - Call attention to a specific place! You can add a fancy sci-fi icon for _aesthetic_ too
 * PopOut! - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
-* Roof & Overhead Tiles - to put roofs above your map that disappear automatically
 * [Sensor-Sight](https://github.com/BoltsJ/sensor-sight) - Show tokens within sensors of your mech easily. **Requires manual installation**
 * Show Art - Pull up that fancy PC/NPC art you commissioned, no more low-res portraits!
 * The Furnace - a lot of modules require this to work so I just put it in there. it is specifically for macros and other quality of life improvements with the drawing tools
