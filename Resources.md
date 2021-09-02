@@ -27,7 +27,7 @@ Should be compatible with each other and the system as of last time of page edit
 * Dice Tray - to have buttons to roll dice instead of typing a function
 * Dice So Nice! - so you have 3d Dice that Roll on the screen
 * Drag Ruler - Show how far you've dragged your tokens, and even indicate if you're going over your speed!
-  * You can use "actor.data.data.mech.speed" to indicate your tokens' speed
+  * You can use `actor.data.data.derived.mm.Speed` to indicate your tokens' speed
 * Drag Upload - so you can drag and drop images straight from your desk top to Foundry
 * Ernie's Modern UI - is nice. Combine this with Tidy UI
 * FX Master - for weather and filter Effects
