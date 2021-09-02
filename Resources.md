@@ -9,7 +9,6 @@ Modules that you should really be using
 * [Lancer Conditions](https://github.com/Eranziel/lancer-conditions) - Adds a variety of token status icons, graphics thanks to Cancermantis and Hayley on [PilotNET](https://discord.gg/DWv5xYZRvf). Must be installed from Github
 * [Hex Token Size Support](https://foundryvtt.com/packages/hex-size-support/) - Makes Foundry's support for size >1 mechs _vastly_ better
 * [Lancer Initiative](https://foundryvtt.com/packages/lancer-initiative/) - Reworks Foundry's initiative to work more like you'd expect in Lancer
-* [Status Icon Counter](https://foundryvtt.com/packages/statuscounter/) - to add numbers to status icons. Want to apply multiple stacks of burn? Here's how!
 
 ## Other recommendations
 
@@ -39,11 +38,12 @@ Should be compatible with each other and the system as of last time of page edit
 * PopOut! - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
 * [Sensor-Sight](https://github.com/BoltsJ/sensor-sight) - Show tokens within sensors of your mech easily. **Requires manual installation**
 * Show Art - Pull up that fancy PC/NPC art you commissioned, no more low-res portraits!
-* The Furnace - a lot of modules require this to work so I just put it in there. it is specifically for macros and other quality of life improvements with the drawing tools
+* Status Icon Counter - to add numbers to status icons, similar to Roll20's functionality. Want to apply multiple stacks of burn? Here's how!
+* The Furnace - a lot of modules require this to work so I just put it in there. it is specifically for macros and other quality of life improvements with the drawing tools.
 * Turn Marker - mark the current character's turns token.
 * Token Action HUD - Take most actions without needing to open your Pilot's sheet! Now with dedicated LANCER support.
-* Token Tooltip Alt - Want to get E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
-  * We have a sample setup [here](https://cdn.discordapp.com/attachments/760966283545673730/787410977947779092/tta.json)
+* Token Tooltip Alt - Want to see E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
+  * We have a sample setup [here](https://gist.github.com/Eranziel/c25e66938c4b3328deb56f03ed9a823c)
 * Token Hotbar - Have a macro hotbar that swaps based on the highlighted token.
 * T is for Target - Target tokens by just hovering & pressing T
 * Wall Height - for messing with line of sight.
