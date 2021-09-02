@@ -19,6 +19,7 @@ Should be compatible with each other and the system as of last time of page edit
 * [Adventure Log](https://foundryvtt.com/packages/adventure-log/) - Use templated journals for fancy mission logs. Developed for Lancer, but works anywhere.
 * Arms Reach - so players can only open door if their token is adjacent to the door.
 * Bar Brawl - Customize your token's bars to your heart's content!
+* Combat Booster - Mark whose turn it currently is, among other features. Works well with Lancer Initiative.
 * Combat Numbers - Minor visual improvement. Pops up little numbers when units take damage
 * Combat Tracker Effect Icon Tooltips - shows a tooltip when hovering over an effect icon in the combat tracker.
 * Cycle Token Stack - Have a bunch of tokens overlapping each other? Just keep clicking to get to the next one!
@@ -40,7 +41,6 @@ Should be compatible with each other and the system as of last time of page edit
 * Show Art - Pull up that fancy PC/NPC art you commissioned, no more low-res portraits!
 * Status Icon Counter - to add numbers to status icons, similar to Roll20's functionality. Want to apply multiple stacks of burn? Here's how!
 * The Furnace - a lot of modules require this to work so I just put it in there. it is specifically for macros and other quality of life improvements with the drawing tools.
-* Turn Marker - mark the current character's turns token.
 * Token Action HUD - Take most actions without needing to open your Pilot's sheet! Now with dedicated LANCER support.
 * Token Tooltip Alt - Want to see E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
   * We have a sample setup [here](https://gist.github.com/Eranziel/c25e66938c4b3328deb56f03ed9a823c)
