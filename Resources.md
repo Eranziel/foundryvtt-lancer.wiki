@@ -37,9 +37,9 @@ Should be compatible with each other and the system as of last time of page edit
 * Permission Viewer - for easier Permission change on actors and items 
 * Pings - Call attention to a specific place! You can add a fancy sci-fi icon for _aesthetic_ too
 * PopOut! - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
+* Resource Icons - to add numerical status icons to tokens, similar to Roll20's functionality.
 * [Sensor-Sight](https://github.com/BoltsJ/sensor-sight) - Show tokens within sensors of your mech easily. **Requires manual installation**
 * Show Art - Pull up that fancy PC/NPC art you commissioned, no more low-res portraits!
-* Status Icon Counter - to add numbers to status icons, similar to Roll20's functionality. Want to apply multiple stacks of burn? Here's how!
 * The Furnace - a lot of modules require this to work so I just put it in there. it is specifically for macros and other quality of life improvements with the drawing tools.
 * Token Action HUD - Take most actions without needing to open your Pilot's sheet! Now with dedicated LANCER support.
 * Token Tooltip Alt - Want to see E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
