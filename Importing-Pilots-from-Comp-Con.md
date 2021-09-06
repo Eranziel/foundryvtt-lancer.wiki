@@ -95,3 +95,6 @@ Go to the character sheet and select the “RM-4://SYNC” tab. Click on the dro
 
 Click on the button in the “Download” section and the import will begin. Once completed, check the Pilot and their Mechs and Deployables to verify everythign imported correctly. Manual tweaks can be made as well.  
 ![](https://i.imgur.com/lBHxJzr.png) ![](https://i.imgur.com/eNZtOic.png)
+
+### Lancer version referenced
+Lancer v1.0.0 or upwards
