@@ -31,8 +31,8 @@ You will need to create the scenes in which your the combat encounters will take
 ## Creating Actors
 There are 4 types of actors on Lancer for Foundry VTT.
 - **Pilots** - Basic PC character sheet. You'll need at least one for each player. These will be linked to the mechs and deployables the combo will need.
-- **Mechs** - Mechs are the sheets that will be mostly used in combat. Will be linked to the Pilot sheet. These will be created when you import the pilot's sheet. If you aren't using Comp/Con you'll have to create these manually.
-- **Deployables** - Refer to the systems that create deployables. These are created on sync, but won't be statted out or have tokens for it, so remember filling these before starting your session.
+- **Mechs** - Mechs are the sheets that will be mostly used in combat. Will be linked to the Pilot sheet. These will be created when you [import the pilot's sheet](https://github.com/Eranziel/foundryvtt-lancer/wiki/Importing-Pilots-from-Comp-Con). If you aren't using Comp/Con you'll have to create these manually.
+- **Deployables** - Refer to the systems that create deployables. These are created on sync, but won't be statted out or have tokens for it, so remember to fill these out before starting your session.
 - **NPCs** - Create one of these for every type of enemies your players will be facing. These use the NPC creation rules on the GM's Section of the book. You can drag and drop classes, templates and traits from the compendium to fill these.
 
 ### Creating NPCs
