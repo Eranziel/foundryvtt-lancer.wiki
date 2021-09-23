@@ -1,6 +1,6 @@
 ## Set up a Comp/Con account 
 
-If you already have a Comp/Con account you can skip this step.
+If you already have a Comp/Con account, you can skip this section.
 
 <details>
 <summary><b>Setting up a Comp/Con Account step by step</b></summary>
@@ -29,7 +29,7 @@ Once confirmed you can now sign in with your email and password in the log in pa
 If you are importing a pilot, you can skip this section.  
 
 <details>
-<summary><b>Creating a pilot and getting the vault code</b></summary>
+<summary><b>Creating a pilot and getting the Vault Code</b></summary>
   
 Make sure you are signed in to Comp/Con, and go to the **“Pilot Roster”**.  Select **“Add New Pilot”** from the menu.  
 ![](https://i.imgur.com/NtTqqKX.png)
@@ -44,12 +44,12 @@ Once pilot creation is complete, click on the pilot in the list. On the bottom n
 Underneath the stat row, there is a **“Omninet Vault”** section. In the section there is a QR code icon.  
 ![](https://i.imgur.com/3MqXgOy.png)
 
-Click that icon to copy the vault code to your clipboard and send it to your GM. It will look something like this:  
+Click that icon to copy the Vault Code to your clipboard and send it to your GM. It will look something like this:  
 `b547b9f7-ab99-44f7-b1da-e2f821103b55//d0119da9-cb46-46b9-aff9-484ce0271109`
 
 </details>
 
-## Importing a pilot into your C/C account
+## Importing a pilot into your Comp/Con account
 
 If you already have the pilots imported into Comp/Con, you can skip this section.
 
@@ -64,7 +64,7 @@ Choose **“Vault Import”**, then paste the vault code into the box and click 
 
 </details>
 
-## Logging in to your Comp/Con account in foundry
+## Logging in to your Comp/Con account in Foundry
 
 <details>
 <summary>ℹ️ If players are going to import their own pilots, they will need need the **“Create New Actors”** permission in Foundry's permission configuration in order to create Mechs and Deployables.</summary>
@@ -80,7 +80,7 @@ Enter the email you use for Comp/Con and your Comp/Con password into the form an
 
 ## Importing a pilot from Comp/Con to Foundry
 
-**⚠️ Make sure to import all lcps used before importing a pilot ⚠️**  
+**⚠️ Make sure to import all LCPs used before importing a pilot ⚠️**  
 [Importing LCPs](https://github.com/Eranziel/foundryvtt-lancer#lancer-compendium-manager-aka-lcp-importer)
 
 Go to the **“Actors”** tab in Foundry and click the **“Create Actor”**. Enter a name and make sure the type is set to pilot.  
@@ -93,7 +93,7 @@ Right-click on the actor in the sidebar and choose **“Configure Permissions”
 Go to the character sheet and select the **“RM-4://SYNC”** tab. Click on the dropdown box and select the Pilot you want to import.  
 ![](https://i.imgur.com/TM7iDaW.png)
 
-Click on the button in the **“Download”** section and the import will begin. Once completed, check the Pilot and their Mechs and Deployables to verify everythign imported correctly. Manual tweaks can be made as well.  
+Click on the button in the **“Download”** section and the import will begin. Once completed, check the Pilot and their Mechs and Deployables to verify everything imported correctly. Manual tweaks can be made as well.  
 ![](https://i.imgur.com/lBHxJzr.png) ![](https://i.imgur.com/eNZtOic.png)
 
 ## Lancer version referenced
