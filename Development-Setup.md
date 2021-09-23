@@ -2,22 +2,22 @@ Development prerequisites are `npm` and `gulp`. Updating to the latest version o
 
 This guide is written with Linux in mind, although most steps are similar on Windows.
 
-First, ensure you have `npm` installed. There are a few ways to do this, [here's a handy guide for Linux](https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/).
+First, ensure you have `npm` installed. There are a few ways to do this, [here's a handy guide for Debian based Linux](https://github.com/nodesource/distributions/blob/master/README.md#installation-instructions).
 
-Install packages and `gulp`
+Install packages and, optionally, `gulp`
 
+```bash
+npm install -g gulp-cli # Optional
+npm clean-install
 ```
-npm install -g gulp-cli
-npm install
-```
 
-To update Node.js, you can follow [this guide](https://phoenixnap.com/kb/update-node-js-version). Version 10 is the minimum requirement and can be confirmed by using the command `node -v`.
+To update Node.js, you can follow [this guide](https://phoenixnap.com/kb/update-node-js-version). Version 14 is the minimum requirement and can be confirmed by using the command `node -v`.
 
 ### Link
 In order for the project's build task to update the system files in your Foundry instance, you need to link the project's `dist` directory to your Foundry data directory (the one containing Config, Data, and Logs). This can be done automatically by `gulp`. To do so, edit `foundryconfig.json` with the path to your Foundry data directory, then run the `link` script:
-```
+```bash
 gulp link
-or
+# or
 npm run link
 ```
 #### Linking on Windows 
@@ -29,7 +29,7 @@ To link, you'll need to make sure the repository lives somewhere accessible by t
 
 Note that the way you build your container can make these commands vary a lot:
 ```bash
-docker exec -it {FOUNDRY_CONTAINER} bash
+docker exec -it ${FOUNDRY_CONTAINER} bash
 ln -s {PATH_TO_REPOSITORY}/dist {PATH_TO_FOUNDRY_FOLDER}/Data/systems/foundry
 ```
 
@@ -38,26 +38,39 @@ Once you have your import process set up, you're ready to build.
 
 To compile once, use the `build` script:
 
-```
+```bash
 gulp build
-or
+# or
 npm run build
 ```
 
 To compile whenever a file changes, use the `watch` script:
 
-```
+```bash
 gulp watch
-or
+# or
 npm run watch
 ```
 
 To see all the tasks, use
 
-```
+```bash
 gulp -T
-or
+# or
 npm run
 ```
 
 Once a build is completed, files will be placed in the `dist` folder. If you also completed the `link` task mentioned above, they'll also be placed in your systems folder, and ready to use in Foundry!
+
+### Vite server
+Once the system is built and linked, you can use the development server provided by [Vite](https://vitejs.dev/) to test changes more easily.
+
+To launch the server, make sure Foundry is running, then use
+
+```bash
+gulp serve
+# or
+npm run serve
+```
+
+Your web browser will launch and connect to `http://localhost:30001/` which will sit between your browser and Foundry, allowing it to quickly replace files that were changed and reload foundry, as well as hot reload any modules configured for it. More details can be found on the Foundry [community wiki page](https://foundryvtt.wiki/en/development/guides/vite).
