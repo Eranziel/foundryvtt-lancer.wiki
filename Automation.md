@@ -1,7 +1,7 @@
 ## Overview
 Automation is generally defined as the in-system functionality to automatically pick up changes to actors/items and act on them, or automatically make changes to actors/items based off not-directly-related actions.
 
-For example, deducting structure when rolling on the structure table, or automatically detecting when HP goes to 0 or below then automatically rolling on the structure table.
+For example, deducting structure when rolling on the structure table, or automatically detecting when HP goes to 0 or below and then automatically rolling on the structure table.
 
 ## Controls
 There are two levels of controls for automation:
@@ -18,4 +18,4 @@ There are two levels of controls for automation:
 * Self Heat from Attacks
   * Turning off the "Self Heat from Attacks" setting within the System Automation Settings will prevent weapons with the Overkill or Heat (Self) tags from automatically adding heat to the actor. Rolling to attack with a weapon with either of these tags will still state in chat how much heat should be added from a given attack.
 * Remove Templates Each Turn
-  * Turning on the "Remove Templates Each Turn" setting within the System Automation Settings will automatically clear all measured templates placed on a scene at the end of each turn.
+  * Turning on the "Remove Templates Each Turn" setting within the System Automation Settings will automatically clear all measured templates placed on a scene via the AOE Template Macros at the end of each turn, while leaving manually created templates in place.
