@@ -4,10 +4,9 @@ Automation is generally defined as the in-system functionality to automatically 
 For example, deducting structure when rolling on the structure table, or automatically detecting when HP goes to 0 or below then automatically rolling on the structure table.
 
 ## Controls
-There will be 3 levels of controls for automation:
-1. Master "Off Switch" in System Settings.
-2. Grouped off switches for features. Will not be at a function-level, but (for example) disable all weapon damage automatically applying, automatically rolling on tables, etc.
-3. Function-level off switches within an "options" object. Primarily meant for macro-level overrides.
+There are two levels of controls for automation:
+1. A master "Off Switch" setting in System Automation Settings, which can be accessed from within the System Settings. Turning this off will disable all current implementations of system automation.
+2. "Off Switches" for specific types of automation within the system, which are also found in System Automation Settings. Turning one of these off will only disable the specific type of automation it is associated with.
 
 ## Current Implementations
 * Attack rolls
