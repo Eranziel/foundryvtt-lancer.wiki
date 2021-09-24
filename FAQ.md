@@ -39,8 +39,10 @@ There are several great modules for that that do slightly different things:
 
 ## Where's all my data to build NPCs and players?
 
-See [here](https://github.com/Eranziel/foundryvtt-lancer#lancer-compendium-manager-aka-lcp-importer).
+When you create a new world and log in to it for the first time, the system will prompt you to install the latest core Lancer data. This will create compendiums that contain all player-facing data from the core rulebook, such as core frames, systems, and weapons. All non-core Lancer data, including core NPCs, data from The Long Rim, and data from No Room For A Wallflower, must be added to the system manually by importing the associated LCP files within the Lancer Compendium Manager, which is found in the Compendium tab of your world, directly below Create Compendium:
 
-## How do I do [insert basic thing]
+![](https://cdn.discordapp.com/attachments/891083531156070490/891083558041559070/unknown.png)
+
+## How do I do [insert basic thing]?
 
 Probably worth checking out the [Foundry Knowledge Base](https://foundryvtt.com/kb/).
