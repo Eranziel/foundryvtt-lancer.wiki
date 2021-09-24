@@ -81,7 +81,7 @@ Enter the email you use for Comp/Con and your Comp/Con password into the form an
 ## Importing a pilot from Comp/Con to Foundry
 
 **⚠️ Make sure to import all LCPs used before importing a pilot ⚠️**  
-[Importing LCPs](https://github.com/Eranziel/foundryvtt-lancer#lancer-compendium-manager-aka-lcp-importer)
+[Importing LCPs](https://github.com/Eranziel/foundryvtt-lancer/wiki/FAQ#wheres-all-my-data-to-build-npcs-and-players)
 
 Go to the **“Actors”** tab in Foundry and click the **“Create Actor”**. Enter a name and make sure the type is set to pilot.  
 ℹ️ If the Pilot is in a folder, all of their Mechs and Deployables will import into that same folder.  
