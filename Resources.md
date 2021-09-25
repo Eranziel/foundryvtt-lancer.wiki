@@ -45,6 +45,7 @@ Should be compatible with each other and the system as of last time of page edit
 * [Token Action HUD](https://foundryvtt.com/packages/token-action-hud/) - Take most actions without needing to open your Pilot's sheet! Now with dedicated LANCER support.
 * [Token Tooltip Alt](https://foundryvtt.com/packages/token-tooltip-alt) - Want to see E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
   * We have a sample setup [here](https://gist.github.com/Eranziel/c25e66938c4b3328deb56f03ed9a823c)
+  * Three setup options by DancingGolem#9010 on Pilot NET is available [here](https://drive.google.com/drive/folders/1PWTdqUr-IX1bxeqkU0mmxkdTn9SIzqVz?usp=sharing). A screenshot is available in the folder.
 * [Token Hotbar](https://foundryvtt.com/packages/foundry-token-hotbar) - Have a macro hotbar that swaps based on the highlighted token.
 * [T is for Target](https://foundryvtt.com/packages/t-is-for-target) - Target tokens by just hovering & pressing T
 * [Wall Height](https://foundryvtt.com/packages/wall-height) - for messing with line of sight.
