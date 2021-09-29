@@ -11,6 +11,6 @@ To trigger an attack macro, click the d20 icon next to a weapon on an actor shee
 
 Targeting tokens allows for greater configuration in the HUD, and targets can be changed on the fly. The Invisible and Lock On status of your target(s) is included in the rolls. Cover can be configured individually per target, as well as general accuracy increase/decrease buttons for the whole attack and per target. One attack roll will be made per target and compared to the target(s) appropriate defenses to state hit/miss/crit results. Damage and crit damage will be rolled based on those results. 
 
-![](https://i.imgur.com/HdxJGYO.gif)
+![](https://i.imgur.com/fAZ3ZTv.gif)
 
 If the weapon has AOE ranges, buttons to place corresponding templates are in the HUD title bar. Placing these templates will target tokens they cover, other than the originator. 
