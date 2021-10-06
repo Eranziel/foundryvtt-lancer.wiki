@@ -16,7 +16,7 @@ My recommendation: Just make a throwaway world, open it up, and start messing ar
 
 ## How do I set up an NPC?
 
-[See the GIF here](https://thumbs.gfycat.com/CandidHalfAnemoneshrimp-mobile.mp4).
+[See the GIF here](https://thumbs.gfycat.com/CandidHalfAnemoneshrimp-mobile.mp4), or check out the [brief guide here](https://github.com/Eranziel/foundryvtt-lancer/wiki#creating-npcs).
 
 ## How do I set up hexes?
 
