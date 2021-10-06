@@ -36,6 +36,7 @@ There are 4 types of actors on Lancer for Foundry VTT.
 - **NPCs** - Create one of these for every type of enemies your players will be facing. These use the NPC creation rules on the GM's Section of the book. You can drag and drop classes, templates and traits from the compendium to fill these.
 
 ### Creating NPCs
+[See the GIF of creating an NPC here](https://thumbs.gfycat.com/CandidHalfAnemoneshrimp-mobile.mp4), or
 <details>
 <summary>Follow these 9 steps to create your NPCs in Foundry. Takes less than 3 minutes each.</summary>
 
