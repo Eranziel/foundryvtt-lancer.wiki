@@ -33,3 +33,6 @@ pilots.
 Once all needed LCPs are imported, click the "Start Migrating Pilots" button on the migration window to start migrating all of your pilots. 
 If you close the migration window while working on your LCPs, you can migrate your pilots individually by right clicking
 on them in the Actors sidebar and clicking "Migrate Pilot".
+
+### Troubleshooting
+* If you are unable to add tokens to a new combat encounter after migrating, click the gear icon on the combat tracker and change the tracked resource. After doing so, you should be able to add tokens to encounters again.
