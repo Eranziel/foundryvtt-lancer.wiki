@@ -34,6 +34,7 @@ Should be compatible with each other and the system as of last time of page edit
 * [Ernie's Modern UI](https://foundryvtt.com/packages/ernies-modern-layout) - is nice. Combine this with Tidy UI
 * [FX Master](https://foundryvtt.com/packages/fxmaster) - for weather and filter Effects
 * [Less Fog](https://foundryvtt.com/packages/lessfog) - so Fog of war is not just black and players can see explored area in the map.
+* [Maestro](https://foundryvtt.com/packages/maestro) - allows for sound effects on item usage and turn start ([see notes](https://github.com/Eranziel/foundryvtt-lancer/wiki/Module-Configuration-Notes#Maestro)).
 * [Mount Up](https://foundryvtt.com/packages/foundryvtt-mountup) - allows tokes to carry or be carried by other tokens ( this is good for grappling XD)
 * [Parallaxia](https://foundryvtt.com/packages/parallaxia/) - for cool moving background stuff 
 * [Permission Viewer](https://foundryvtt.com/packages/permission_viewer) - for easier Permission change on actors and items 

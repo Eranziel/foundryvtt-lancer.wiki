@@ -20,7 +20,10 @@ gulp link
 # or
 npm run link
 ```
+(If this fails, you may first have to run the build process once.)
+
 #### Linking on Windows 
+
 Windows seems to think that creating symbolic links is dangerous, so this script must be run using an Administrator command prompt/Powershell.
 
 #### Linking with Docker
