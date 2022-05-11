@@ -9,7 +9,6 @@ Modules that you should really be using
 * [Lancer Conditions](https://github.com/Eranziel/lancer-conditions) - Adds a variety of token status icons, graphics thanks to Cancermantis and Hayley on [PilotNET](https://discord.gg/DWv5xYZRvf). Must be installed from Github
 * [Hex Token Size Support](https://foundryvtt.com/packages/hex-size-support/) - Makes Foundry's support for size >1 mechs _vastly_ better
   * Consider using Kuenaimaku's [branch](https://github.com/Kuenaimaku/Hex-Size-Support) if this module frustrates you.
-* ~~[Lancer Initiative](https://foundryvtt.com/packages/lancer-initiative/)~~ (now builtin to lancer) - Reworks Foundry's initiative to work more like you'd expect in Lancer
 
 ## Other recommendations
 
@@ -32,24 +31,24 @@ Should be compatible with each other and the system as of last time of page edit
   * [Terrain Ruler](https://foundryvtt.com/packages/terrain-ruler) + [Enhanced Terrain Layer](https://foundryvtt.com/packages/enhanced-terrain-layer) - Allows the creation of difficult terrain that interacts with the Drag Ruler and is displayed to the players when dragging the tokens around.
   * [Lancer Speed Provider](https://foundryvtt.com/packages/lancer-speed-provider) - Accounts for boost from overcharge as well as status conditions that affect movement.
 * [Drag Upload](https://foundryvtt.com/packages/dragupload/) - so you can drag and drop images straight from your desk top to Foundry
-* [Ernie's Modern UI](https://foundryvtt.com/packages/ernies-modern-layout) - is nice. Combine this with Tidy UI
+* [Ernie's Modern UI](https://foundryvtt.com/packages/ernies-modern-layout) - is nice. Combine this with Tidy UI.
+  * If you notice UI or layout bugs with the system, disable this first when debugging/testing.
 * [FX Master](https://foundryvtt.com/packages/fxmaster) - for weather and filter Effects
 * [Less Fog](https://foundryvtt.com/packages/lessfog) - so Fog of war is not just black and players can see explored area in the map.
 * [Maestro](https://foundryvtt.com/packages/maestro) - allows for sound effects on item usage and turn start ([see notes](https://github.com/Eranziel/foundryvtt-lancer/wiki/Module-Configuration-Notes#Maestro)).
 * [Mount Up](https://foundryvtt.com/packages/foundryvtt-mountup) - allows tokes to carry or be carried by other tokens ( this is good for grappling XD)
 * [Parallaxia](https://foundryvtt.com/packages/parallaxia/) - for cool moving background stuff 
-* [Permission Viewer](https://foundryvtt.com/packages/permission_viewer) - for easier Permission change on actors and items 
-* [Pings](https://foundryvtt.com/packages/pings/) - Call attention to a specific place! You can add a fancy sci-fi icon for _aesthetic_ too
+* [Permission Viewer](https://foundryvtt.com/packages/permission_viewer) - for easier Permission change on actors and items.
+* [PnP](https://foundryvtt.com/packages/pointer) - More customizable pointer and ping module.
 * [PopOut!](https://foundryvtt.com/packages/popout) - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
 * [Resource Icons](https://foundryvtt.com/packages/resource-icons) - to add numerical status icons to tokens, similar to Roll20's functionality.
 * [Sensor-Sight](https://github.com/BoltsJ/sensor-sight) - Show tokens within sensors of your mech easily. **Requires manual installation**
 * [Show Art](https://foundryvtt.com/packages/token-hud-art-button) - Pull up that fancy PC/NPC art you commissioned, no more low-res portraits!
 * [Token Action HUD](https://foundryvtt.com/packages/token-action-hud/) - Take most actions without needing to open your Pilot's sheet! Now with dedicated LANCER support.
 * [Token Tooltip Alt](https://foundryvtt.com/packages/token-tooltip-alt) - Want to see E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
+  * [Here](https://github.com/Kuenaimaku/lancer-tta-configs) is a repo with a bunch of demo configs.
   * We have a sample setup [here](https://gist.github.com/Eranziel/c25e66938c4b3328deb56f03ed9a823c)
-  * Three setup options by DancingGolem#9010 on Pilot NET is available [here](https://drive.google.com/drive/folders/1PWTdqUr-IX1bxeqkU0mmxkdTn9SIzqVz?usp=sharing). A screenshot is available in the folder.
 * [Token Hotbar](https://foundryvtt.com/packages/foundry-token-hotbar) - Have a macro hotbar that swaps based on the highlighted token.
-* ~~[T is for Target](https://foundryvtt.com/packages/t-is-for-target)~~ (now builtin to foundry) - Target tokens by just hovering & pressing T
 * [Wall Height](https://foundryvtt.com/packages/wall-height) - for messing with line of sight.
 
 # Other
