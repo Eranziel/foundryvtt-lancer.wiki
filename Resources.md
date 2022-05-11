@@ -8,7 +8,8 @@ This is based off a list Flintwyrm put together in [PilotNET](https://discord.gg
 Modules that you should really be using
 * [Lancer Conditions](https://github.com/Eranziel/lancer-conditions) - Adds a variety of token status icons, graphics thanks to Cancermantis and Hayley on [PilotNET](https://discord.gg/DWv5xYZRvf). Must be installed from Github
 * [Hex Token Size Support](https://foundryvtt.com/packages/hex-size-support/) - Makes Foundry's support for size >1 mechs _vastly_ better
-* [Lancer Initiative](https://foundryvtt.com/packages/lancer-initiative/) - Reworks Foundry's initiative to work more like you'd expect in Lancer
+  * Consider using Kuenaimaku's [branch](https://github.com/Kuenaimaku/Hex-Size-Support) if this module frustrates you.
+* ~~[Lancer Initiative](https://foundryvtt.com/packages/lancer-initiative/)~~ (now builtin to lancer) - Reworks Foundry's initiative to work more like you'd expect in Lancer
 
 ## Other recommendations
 
@@ -48,7 +49,7 @@ Should be compatible with each other and the system as of last time of page edit
   * We have a sample setup [here](https://gist.github.com/Eranziel/c25e66938c4b3328deb56f03ed9a823c)
   * Three setup options by DancingGolem#9010 on Pilot NET is available [here](https://drive.google.com/drive/folders/1PWTdqUr-IX1bxeqkU0mmxkdTn9SIzqVz?usp=sharing). A screenshot is available in the folder.
 * [Token Hotbar](https://foundryvtt.com/packages/foundry-token-hotbar) - Have a macro hotbar that swaps based on the highlighted token.
-* [T is for Target](https://foundryvtt.com/packages/t-is-for-target) - Target tokens by just hovering & pressing T
+* ~~[T is for Target](https://foundryvtt.com/packages/t-is-for-target)~~ (now builtin to foundry) - Target tokens by just hovering & pressing T
 * [Wall Height](https://foundryvtt.com/packages/wall-height) - for messing with line of sight.
 
 # Other
