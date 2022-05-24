@@ -53,7 +53,7 @@ If you already have the pilots imported into Comp/Con, you can skip this section
 <details>
 <summary><b>Importing a pilot via Share Code</b></summary>
 
-Make sure you are signed in to Comp/Con, and go to the **“Pilot Roster”**.  Select **“Add New Pilot”** from the bottom of the pilot list.  
+Go to the **“Pilot Roster”**.  Select **“Import Pilot”** from the bottom of the pilot list.  
 ![](https://i.imgur.com/F6CNe2y.png)
 
 Choose **“Import From Share Code”**, then paste the Share Code into the box and click the **“Search”** button. Once the pilot data is loaded you will be able to choose between importing as a remote resource, or as a copy. If you want to import the pilot into Foundry via login, you will have to import as a copy.
@@ -87,7 +87,7 @@ Go to the **“Actors”** tab in Foundry and click the **“Create Actor”**. 
 Right-click on the actor in the sidebar and choose **“Configure Permissions”** from the menu. Select observer for **“All Player”** if you want players to be able to see each others' character sheets. Select Owner for the player that the Pilot belongs to.  
 ![](https://i.imgur.com/eRDKDC3.png) ![](https://i.imgur.com/qr9CCHa.png)
 
-Go to the character sheet and select the **“RM-4://SYNC”** tab. Click on the dropdown box and select the Pilot you want to import. You cannot import pilots that are loaded as remote resources with this method.
+Go to the character sheet and select the **“RM-4://SYNC”** tab. Click on the dropdown box and select the Pilot you want to import. You cannot import pilots that are loaded as remote resources with this method - paste the Share Code into the dialog box instead.
 ![](https://i.imgur.com/TM7iDaW.png)
 
 Click on the button in the **“Download”** section and the import will begin. Once completed, check the Pilot and their Mechs and Deployables to verify everything imported correctly. Manual tweaks can be made as well.  
