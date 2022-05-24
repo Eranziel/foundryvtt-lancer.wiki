@@ -24,28 +24,25 @@ Once confirmed you can now sign in with your email and password in the log in pa
 
 </details>
 
-## Create a pilot in Comp/Con and get the Vault Code
+## Create a pilot in Comp/Con and get the Share Code
 
 If you are importing a pilot, you can skip this section.  
 
 <details>
-<summary><b>Creating a pilot and getting the Vault Code</b></summary>
+<summary><b>Creating a pilot and getting the Share Code</b></summary>
   
-Make sure you are signed in to Comp/Con, and go to the **“Pilot Roster”**.  Select **“Add New Pilot”** from the menu.  
-![](https://i.imgur.com/NtTqqKX.png)
+Make sure you are signed in to Comp/Con, and go to the **“Pilot Roster”**.  Select **“Create New Pilot”** from the bottom of the pilot list.  
+![](https://i.imgur.com/F6CNe2y.png)
 
 Choose **“Create New Pilot”**, and follow the wizard.
 
-ℹ️ The Vault Code is also available from the **“Comp/Con Vault Record”** option in the cog menu on the Roster page or character sheet.
+ℹ️ The Share Code is also available from the **“Get Share Code”** option in the cog menu on the Roster page or character sheet.
 
-Once pilot creation is complete, click on the pilot in the list. On the bottom navigation bar, select the **“Dossier”** tab.  
+Once pilot creation is complete, click on the pilot in the list. On the bottom navigation bar, open the gear menu and select **“Get Share Code”**
 ![](https://i.imgur.com/vc4Unjv.png)
 
-Underneath the stat row, there is a **“Omninet Vault”** section. In the section there is a QR code icon.  
-![](https://i.imgur.com/3MqXgOy.png)
-
-Click that icon to copy the Vault Code to your clipboard and send it to your GM. It will look something like this:  
-`b547b9f7-ab99-44f7-b1da-e2f821103b55//d0119da9-cb46-46b9-aff9-484ce0271109`
+Copy the Share Code to your clipboard and send it to your GM. It will be 6 alphanumeric characters, something like this:  
+`HL3WEN`
 
 </details>
 
@@ -54,13 +51,13 @@ Click that icon to copy the Vault Code to your clipboard and send it to your GM.
 If you already have the pilots imported into Comp/Con, you can skip this section.
 
 <details>
-<summary><b>Importing a Vault Code</b></summary>
+<summary><b>Importing a pilot via Share Code</b></summary>
 
-Make sure you are signed in to Comp/Con, and go to the **“Pilot Roster”**.  Select **“Add New Pilot”** from the menu.  
-![](https://i.imgur.com/NtTqqKX.png)
+Make sure you are signed in to Comp/Con, and go to the **“Pilot Roster”**.  Select **“Add New Pilot”** from the bottom of the pilot list.  
+![](https://i.imgur.com/F6CNe2y.png)
 
-Choose **“Vault Import”**, then paste the vault code into the box and click the **“Link Pilot”** button. Once the pilot data is loaded click the **“Confirm”** button.  
-![](https://i.imgur.com/4YPTnKL.png)
+Choose **“Import From Share Code”**, then paste the Share Code into the box and click the **“Search”** button. Once the pilot data is loaded you will be able to choose between importing as a remote resource, or as a copy. If you want to import the pilot into Foundry via login, you will have to import as a copy.
+![](https://i.imgur.com/s2jctbT.png)
 
 </details>
 
@@ -90,7 +87,7 @@ Go to the **“Actors”** tab in Foundry and click the **“Create Actor”**. 
 Right-click on the actor in the sidebar and choose **“Configure Permissions”** from the menu. Select observer for **“All Player”** if you want players to be able to see each others' character sheets. Select Owner for the player that the Pilot belongs to.  
 ![](https://i.imgur.com/eRDKDC3.png) ![](https://i.imgur.com/qr9CCHa.png)
 
-Go to the character sheet and select the **“RM-4://SYNC”** tab. Click on the dropdown box and select the Pilot you want to import.  
+Go to the character sheet and select the **“RM-4://SYNC”** tab. Click on the dropdown box and select the Pilot you want to import. You cannot import pilots that are loaded as remote resources with this method.
 ![](https://i.imgur.com/TM7iDaW.png)
 
 Click on the button in the **“Download”** section and the import will begin. Once completed, check the Pilot and their Mechs and Deployables to verify everything imported correctly. Manual tweaks can be made as well.  
