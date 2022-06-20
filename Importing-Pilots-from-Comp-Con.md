@@ -39,7 +39,7 @@ Choose **“Create New Pilot”**, and follow the wizard.
 ℹ️ The Share Code is also available from the **“Get Share Code”** option in the cog menu on the Roster page or character sheet.
 
 Once pilot creation is complete, click on the pilot in the list. On the bottom navigation bar, open the gear menu and select **“Get Share Code”**
-![](https://i.imgur.com/vc4Unjv.png)
+![](https://i.imgur.com/MhI53xN.png)
 
 Copy the Share Code to your clipboard and send it to your GM. It will be 6 alphanumeric characters, something like this:  
 `HL3WEN`
