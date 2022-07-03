@@ -30,6 +30,7 @@ Should be compatible with each other and the system as of last time of page edit
 * [Drag Ruler](https://foundryvtt.com/packages/drag-ruler) - Show how far you've dragged your tokens, and even indicate if you're going over your speed!
   * You can use `actor.data.data.derived.mm.Speed` to indicate your tokens' speed
   * [Terrain Ruler](https://foundryvtt.com/packages/terrain-ruler) + [Enhanced Terrain Layer](https://foundryvtt.com/packages/enhanced-terrain-layer) - Allows the creation of difficult terrain that interacts with the Drag Ruler and is displayed to the players when dragging the tokens around.
+  * [Lancer conditions](https://github.com/Eranziel/lancer-conditions) - expanded conditions icons. Configurable, with different packs available.
   * [Lancer Speed Provider](https://foundryvtt.com/packages/lancer-speed-provider) - Accounts for boost from overcharge as well as status conditions that affect movement.
 * [Drag Upload](https://foundryvtt.com/packages/dragupload/) - so you can drag and drop images straight from your desk top to Foundry
 * [Ernie's Modern UI](https://foundryvtt.com/packages/ernies-modern-layout) - is nice. Combine this with Tidy UI.
