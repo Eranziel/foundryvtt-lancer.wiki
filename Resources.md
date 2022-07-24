@@ -8,7 +8,6 @@ This is based off a list Flintwyrm put together in [PilotNET](https://discord.gg
 Modules that you should really be using
 * [Lancer Conditions](https://github.com/Eranziel/lancer-conditions) - Adds a variety of token status icons, graphics thanks to Cancermantis and Hayley on [PilotNET](https://discord.gg/DWv5xYZRvf). Must be installed from Github
 * [Hex Token Size Support](https://foundryvtt.com/packages/hex-size-support/) - Makes Foundry's support for size >1 mechs _vastly_ better
-  * Consider using Kuenaimaku's [branch](https://github.com/Kuenaimaku/Hex-Size-Support) if this module frustrates you.
 
 ## Other recommendations
 
