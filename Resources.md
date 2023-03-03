@@ -36,12 +36,13 @@ Should be compatible with each other and the system as of last time of page edit
 * [Less Fog](https://foundryvtt.com/packages/lessfog) - so Fog of war is not just black and players can see explored area in the map.
 * [Maestro](https://foundryvtt.com/packages/maestro) - allows for sound effects on item usage and turn start ([see notes](https://github.com/Eranziel/foundryvtt-lancer/wiki/Module-Configuration-Notes#Maestro)).
 * [Mount Up](https://foundryvtt.com/packages/foundryvtt-mountup) - allows tokes to carry or be carried by other tokens ( this is good for grappling XD)
-* [Parallaxia (v9 only)](https://foundryvtt.com/packages/parallaxia/) - for cool moving background stuff 
+* [Parallaxia (v9)](https://foundryvtt.com/packages/parallaxia/)/[Tile Scroll (v10)](https://foundryvtt.com/packages/tile-scroll) - for cool moving background stuff. 
 * [Permission Viewer](https://foundryvtt.com/packages/permission_viewer) - for easier Permission change on actors and items.
 * [PnP](https://foundryvtt.com/packages/pointer) - More customizable pointer and ping module.
 * [PopOut!](https://foundryvtt.com/packages/popout) - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
 * [Resource Icons (v9 only)](https://foundryvtt.com/packages/resource-icons) - to add numerical status icons to tokens, similar to Roll20's functionality.
 * [Show Art](https://foundryvtt.com/packages/token-hud-art-button) - Pull up that fancy PC/NPC art you commissioned, no more low-res portraits!
+* [Tile Scroll](https://foundryvtt.com/packages/tile-scroll) - A v10-compatible alternative to Parallaxia.
 * [Token Action HUD](https://foundryvtt.com/packages/token-action-hud/) - Take most actions without needing to open your Pilot's sheet! Now with dedicated LANCER support.
 * [Token Tooltip Alt](https://foundryvtt.com/packages/token-tooltip-alt) - Want to see E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
   * [Here](https://github.com/Kuenaimaku/lancer-tta-configs) is a repo with a bunch of demo configs.
