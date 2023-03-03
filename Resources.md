@@ -15,7 +15,6 @@ In alphabetical order, not merit-based.
 
 Should be compatible with each other and the system as of last time of page edit.
 
-* [Adventure Log](https://foundryvtt.com/packages/adventure-log/) - Use templated journals for fancy mission logs. Developed for Lancer, but works anywhere.
 * [Arms Reach](https://foundryvtt.com/packages/arms-reach) - so players can only open door if their token is adjacent to the door.
 * [Bar Brawl](https://foundryvtt.com/packages/barbrawl) - Customize your token's bars to your heart's content!
   * [Here](https://github.com/Kuenaimaku/lancer-bar-brawl-configs) is a repo with a bunch of brawl configs.
@@ -37,17 +36,16 @@ Should be compatible with each other and the system as of last time of page edit
 * [Less Fog](https://foundryvtt.com/packages/lessfog) - so Fog of war is not just black and players can see explored area in the map.
 * [Maestro](https://foundryvtt.com/packages/maestro) - allows for sound effects on item usage and turn start ([see notes](https://github.com/Eranziel/foundryvtt-lancer/wiki/Module-Configuration-Notes#Maestro)).
 * [Mount Up](https://foundryvtt.com/packages/foundryvtt-mountup) - allows tokes to carry or be carried by other tokens ( this is good for grappling XD)
-* [Parallaxia](https://foundryvtt.com/packages/parallaxia/) - for cool moving background stuff 
+* [Parallaxia (v9 only)](https://foundryvtt.com/packages/parallaxia/) - for cool moving background stuff 
 * [Permission Viewer](https://foundryvtt.com/packages/permission_viewer) - for easier Permission change on actors and items.
 * [PnP](https://foundryvtt.com/packages/pointer) - More customizable pointer and ping module.
 * [PopOut!](https://foundryvtt.com/packages/popout) - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
-* [Resource Icons](https://foundryvtt.com/packages/resource-icons) - to add numerical status icons to tokens, similar to Roll20's functionality.
+* [Resource Icons (v9 only)](https://foundryvtt.com/packages/resource-icons) - to add numerical status icons to tokens, similar to Roll20's functionality.
 * [Show Art](https://foundryvtt.com/packages/token-hud-art-button) - Pull up that fancy PC/NPC art you commissioned, no more low-res portraits!
 * [Token Action HUD](https://foundryvtt.com/packages/token-action-hud/) - Take most actions without needing to open your Pilot's sheet! Now with dedicated LANCER support.
 * [Token Tooltip Alt](https://foundryvtt.com/packages/token-tooltip-alt) - Want to see E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
   * [Here](https://github.com/Kuenaimaku/lancer-tta-configs) is a repo with a bunch of demo configs.
   * We have a sample setup [here](https://gist.github.com/Eranziel/c25e66938c4b3328deb56f03ed9a823c)
-* [Token Hotbar](https://foundryvtt.com/packages/foundry-token-hotbar) - Have a macro hotbar that swaps based on the highlighted token.
 * [Wall Height](https://foundryvtt.com/packages/wall-height) - for messing with line of sight.
 
 # Other
