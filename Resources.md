@@ -20,7 +20,6 @@ Should be compatible with each other and the system as of last time of page edit
 * [Bar Brawl](https://foundryvtt.com/packages/barbrawl) - Customize your token's bars to your heart's content!
   * [Here](https://github.com/Kuenaimaku/lancer-bar-brawl-configs) is a repo with a bunch of brawl configs.
 * [Combat Booster](https://foundryvtt.com/packages/combatbooster) - Mark whose turn it currently is, among other features. Works well with Lancer Initiative.
-* [Combat Numbers](https://foundryvtt.com/packages/combat-numbers) - Minor visual improvement. Pops up little numbers when units take damage
 * [Combat Tracker Effect Icon Tooltips](https://foundryvtt.com/packages/ct-effect-tooltips) - shows a tooltip when hovering over an effect icon in the combat tracker.
 * [Cycle Token Stack](https://foundryvtt.com/packages/cycle-token-stack) - Have a bunch of tokens overlapping each other? Just keep clicking to get to the next one!
 * [Chat Portrait](https://foundryvtt.com/packages/chat-portrait) - so that the picture of the PC and NPC show up with roll and chat messages. 
