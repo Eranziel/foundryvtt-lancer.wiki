@@ -15,10 +15,10 @@ In alphabetical order, not merit-based.
 
 Should be compatible with each other and the system as of last time of page edit.
 
-* [Arms Reach](https://foundryvtt.com/packages/arms-reach) - so players can only open door if their token is adjacent to the door.
 * [Bar Brawl](https://foundryvtt.com/packages/barbrawl) - Customize your token's bars to your heart's content!
   * [Here](https://github.com/Kuenaimaku/lancer-bar-brawl-configs) is a repo with a bunch of brawl configs.
 * [Combat Booster](https://foundryvtt.com/packages/combatbooster) - Mark whose turn it currently is, among other features. Works well with Lancer Initiative.
+  * Alternatively, [Monk's Combat Marker](https://foundryvtt.com/packages/monks-combat-marker) and/or [Monk's Combat Details](https://foundryvtt.com/packages/monks-combat-details)
 * [Combat Tracker Effect Icon Tooltips](https://foundryvtt.com/packages/ct-effect-tooltips) - shows a tooltip when hovering over an effect icon in the combat tracker.
 * [Chat Portrait](https://foundryvtt.com/packages/chat-portrait) - so that the picture of the PC and NPC show up with roll and chat messages. 
 * [Dice Tray](https://foundryvtt.com/packages/dice-calculator) - to have buttons to roll dice instead of typing a function
@@ -35,13 +35,13 @@ Should be compatible with each other and the system as of last time of page edit
 * [Less Fog](https://foundryvtt.com/packages/lessfog) - so Fog of war is not just black and players can see explored area in the map.
 * [Maestro](https://foundryvtt.com/packages/maestro) - allows for sound effects on item usage and turn start ([see notes](https://github.com/Eranziel/foundryvtt-lancer/wiki/Module-Configuration-Notes#Maestro)).
 * [Mount Up](https://foundryvtt.com/packages/foundryvtt-mountup) - allows tokes to carry or be carried by other tokens ( this is good for grappling XD)
-* [Parallaxia (v9)](https://foundryvtt.com/packages/parallaxia/)/[Tile Scroll (v10)](https://foundryvtt.com/packages/tile-scroll) - for cool moving background stuff. 
 * [Permission Viewer](https://foundryvtt.com/packages/permission_viewer) - for easier Permission change on actors and items.
 * [PnP](https://foundryvtt.com/packages/pointer) - More customizable pointer and ping module.
 * [PopOut!](https://foundryvtt.com/packages/popout) - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
 * [Resource Icons (v9 only)](https://foundryvtt.com/packages/resource-icons) - to add numerical status icons to tokens, similar to Roll20's functionality.
 * [Show Art](https://foundryvtt.com/packages/token-hud-art-button) - Pull up that fancy PC/NPC art you commissioned, no more low-res portraits!
-* [Tile Scroll](https://foundryvtt.com/packages/tile-scroll) - A v10-compatible alternative to Parallaxia.
+* [Tile Scroll](https://foundryvtt.com/packages/tile-scroll) - Scroll, rotate, and repeat tiles over time.
+  * [Parallaxia](https://foundryvtt.com/packages/parallaxia) is a v9 equivalent.
 * [Token Action HUD](https://foundryvtt.com/packages/token-action-hud/) - Take most actions without needing to open your Pilot's sheet! Now with dedicated LANCER support.
 * [Token Tooltip Alt](https://foundryvtt.com/packages/token-tooltip-alt) - Want to see E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
   * [Here](https://github.com/Kuenaimaku/lancer-tta-configs) is a repo with a bunch of demo configs.
@@ -49,30 +49,5 @@ Should be compatible with each other and the system as of last time of page edit
 * [Wall Height](https://foundryvtt.com/packages/wall-height) - for messing with line of sight.
 
 # Other
-## Macros
-Note that any macro that doesn't have an associated github repository may be outdated. Any updates will be pinned in [PilotNET](https://discord.gg/DWv5xYZRvf).
-### Condition Macros
-
-**You need the FX Master, Furnace, and Token Magic Effects modules installed to use this**
-
-Flintwyrm & Wrmling put together an amazing package of modules that can be used to apply effects to units with conditions applied to them.
-You can find a download [here](https://cdn.discordapp.com/attachments/760966283545673730/774863160258592798/Lancer_VTT_Condition_FX_0.0.3), but be sure to check the Discord channel's pins as there may be a newer version available
-
-To use them you must have **The Furnace + Token Magic** modules installed. Second you will need **Adventure Importer / Exporter** module to import this Packet into your game. 
-
-Download this packet, go into your world (make sure all of these modules are active) and then go to Game Settings > Configure Setting > Module Setting > Adventure Importer / Exporter > Import Adventure. 
-
-Now these Macros will appear as a Compendium Folder under Macros
-
-### Vlad Combat Drill
-Thanks to WHITESPINE for putting this together.
-
-To use, make a new macro, set it to type "Script", then copy paste the contents of [this file](https://cdn.discordapp.com/attachments/760966283545673730/763549059121283112/drill.js) in. Then simply activate the macro to compute damage (it prompts for more info)
-
-### Repair Macro
-A custom macro to repair all selected tokens.
-
-Code is available [on PilotNET here](https://discordapp.com/channels/426286410496999425/760966283545673730/777742512391192617)
-
 ## Foundry Setup
 Need to install Foundry quickly? Bolts put together a neat script [here](https://gist.github.com/BoltsJ/02216f0f779a510f09625d428af76987) for Debian-based Linux servers!
