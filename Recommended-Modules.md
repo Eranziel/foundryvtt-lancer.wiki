@@ -31,6 +31,7 @@ Should be compatible with each other and the system as of last time of page edit
 * [Ernie's Modern UI](https://foundryvtt.com/packages/ernies-modern-layout) - is nice. Combine this with Tidy UI.
   * If you notice UI or layout bugs with the system, disable this first when debugging/testing.
 * [FX Master](https://foundryvtt.com/packages/fxmaster) - for weather and filter Effects
+* [Lancer Clocks](https://foundryvtt.com/packages/lancer-clocks) - a simple alternate sheet for narrative clocks 
 * [Lancer Weapon FX](https://foundryvtt.com/packages/lancer-weapon-fx) - automatically adds weapon attack animations for all official Massif content.
 * [Less Fog](https://foundryvtt.com/packages/lessfog) - so Fog of war is not just black and players can see explored area in the map.
 * [Maestro](https://foundryvtt.com/packages/maestro) - allows for sound effects on item usage and turn start ([see notes](https://github.com/Eranziel/foundryvtt-lancer/wiki/Module-Configuration-Notes#Maestro)).
