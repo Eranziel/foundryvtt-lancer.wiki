@@ -30,7 +30,8 @@ Should be compatible with each other and the system as of last time of page edit
 * [Drag Upload](https://foundryvtt.com/packages/dragupload/) - so you can drag and drop images straight from your desk top to Foundry
 * [Ernie's Modern UI](https://foundryvtt.com/packages/ernies-modern-layout) - is nice. Combine this with Tidy UI.
   * If you notice UI or layout bugs with the system, disable this first when debugging/testing.
-* [FX Master](https://foundryvtt.com/packages/fxmaster) - for weather and filter Effects
+* [FX Master](https://foundryvtt.com/packages/fxmaster) - for weather and filter Effects.
+* [Grid Aware Templates](https://foundryvtt.com/packages/grid-aware-templates) - makes templates conform more closely to Lancer's RAW AoE patterns.
 * [Lancer Clocks](https://foundryvtt.com/packages/lancer-clocks) - a simple alternate sheet for narrative clocks 
 * [Lancer Weapon FX](https://foundryvtt.com/packages/lancer-weapon-fx) - automatically adds weapon attack animations for all official Massif content.
 * [Less Fog](https://foundryvtt.com/packages/lessfog) - so Fog of war is not just black and players can see explored area in the map.
