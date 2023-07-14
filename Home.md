@@ -23,6 +23,8 @@ We recommend checking out [Encounter Library](https://www.encounterlibrary.com/)
 
 You can also check up our [Resources section](https://github.com/Eranziel/foundryvtt-lancer/wiki/Resources) of this wiki to see a list of recommended modules and a few other bits that may make your overall experience better.
 
+[Eravel's Lancer Foundry Guide](https://docs.google.com/document/d/1VoSrsI_RnlDtrmshNWRdTdY5Xl3eB3oxUxEJt1Vqj44/edit?usp=sharing) also has a lot of detailed advice and how-to's.
+
 ## Basic Setup
 You will need to create the scenes in which your the combat encounters will take place in, as well as character sheets (actors) for your players as well as for the NPCs.
 
