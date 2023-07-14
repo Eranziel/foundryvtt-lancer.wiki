@@ -12,6 +12,8 @@ Check out the [resources wiki](https://github.com/Eranziel/foundryvtt-lancer/wik
 
 We recommend [Encounter Library](https://www.youtube.com/c/EncounterLibrary/playlists) for a non-Lancer guide to Foundry if you want to learn about everything it can do.
 
+Check out [Eravel's Lancer Foundry Guide](https://docs.google.com/document/d/1VoSrsI_RnlDtrmshNWRdTdY5Xl3eB3oxUxEJt1Vqj44/edit?usp=sharing), which has a lot of detailed advice and how-to's.
+
 My recommendation: Just make a throwaway world, open it up, and start messing around. We tried to make it as intuitive to use as possible so you should be able to figure out the Lancer-specific stuff. You can always got to [PilotNET](https://discord.gg/drxVfR3vDn) with any questions you may have!
 
 ## How do I set up an NPC?
