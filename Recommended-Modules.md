@@ -1,9 +1,10 @@
 # Modules
 Below are modules that are highly recommended to enhance your Lancer experience. Note that we can't _guarantee_ compatibility, but anything here has been used by someone playing Lancer at one point.
 
-Unless otherwise listed, these should be available using the Foundry module browser
+Unless specified otherwise, these should all be available using the Foundry module browser
 
-This is based off a list Flintwyrm put together in [PilotNET](https://discord.gg/DWv5xYZRvf), with a few additions.
+Originally based off a list Flintwyrm put together in [PilotNET](https://discord.gg/DWv5xYZRvf), with a few additions.
+
 ## Highly recommended
 * [Hex Size Support](https://foundryvtt.com/packages/hex-size-support/) - provides options to offset token art (useful for square and gridless too!), tweaking token border size & colour, and flipping the orientation of even-sized tokens.
 
