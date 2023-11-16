@@ -5,8 +5,6 @@ Unless otherwise listed, these should be available using the Foundry module brow
 
 This is based off a list Flintwyrm put together in [PilotNET](https://discord.gg/DWv5xYZRvf), with a few additions.
 ## Highly recommended
-Modules that you should really be using
-* [Lancer Conditions](https://github.com/Eranziel/lancer-conditions) - Adds a variety of token status icons, graphics thanks to Cancermantis and Hayley on [PilotNET](https://discord.gg/DWv5xYZRvf). Must be installed from Github.
 * [Hex Size Support](https://foundryvtt.com/packages/hex-size-support/) - provides options to offset token art (useful for square and gridless too!), tweaking token border size & colour, and flipping the orientation of even-sized tokens.
 
 ## Other recommendations
