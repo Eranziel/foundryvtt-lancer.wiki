@@ -29,14 +29,14 @@ Should be compatible with each other and the system as of last time of page edit
 * [Drag Upload](https://foundryvtt.com/packages/dragupload/) - so you can drag and drop images straight from your desk top to Foundry
 * [Ernie's Modern UI](https://foundryvtt.com/packages/ernies-modern-layout) - is nice. Combine this with Tidy UI.
   * If you notice UI or layout bugs with the system, disable this first when debugging/testing.
-* [FX Master](https://foundryvtt.com/packages/fxmaster) - for weather and filter Effects.
+* [FXMaster](https://foundryvtt.com/packages/fxmaster) - for weather and filter Effects.
 * [Grid Aware Templates](https://foundryvtt.com/packages/grid-aware-templates) - makes templates conform more closely to Lancer's RAW AoE patterns.
 * [Lancer Clocks](https://foundryvtt.com/packages/lancer-clocks) - a simple alternate sheet for narrative clocks 
 * [Lancer Weapon FX](https://foundryvtt.com/packages/lancer-weapon-fx) - automatically adds weapon attack animations for all official Massif content.
 * [Less Fog](https://foundryvtt.com/packages/lessfog) - so Fog of war is not just black and players can see explored area in the map.
 * [Maestro](https://foundryvtt.com/packages/maestro) - allows for sound effects on item usage and turn start ([see notes](https://github.com/Eranziel/foundryvtt-lancer/wiki/Module-Configuration-Notes#Maestro)).
 * [Mount Up](https://foundryvtt.com/packages/foundryvtt-mountup) - allows tokes to carry or be carried by other tokens ( this is good for grappling XD)
-* [Permission Viewer](https://foundryvtt.com/packages/permission_viewer) - for easier Permission change on actors and items.
+* [Ownership Viewer](https://foundryvtt.com/packages/permission_viewer) - for easier Permission change on actors and items.
 * [PnP](https://foundryvtt.com/packages/pointer) - More customizable pointer and ping module.
 * [PopOut!](https://foundryvtt.com/packages/popout) - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
 * [Resource Icons (v9 only)](https://foundryvtt.com/packages/resource-icons) - to add numerical status icons to tokens, similar to Roll20's functionality.
