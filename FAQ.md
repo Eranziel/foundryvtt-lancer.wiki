@@ -8,7 +8,7 @@ Check out the new [Migration Page](https://github.com/Eranziel/foundryvtt-lancer
 
 Check out [PilotNET](https://discord.gg/drxVfR3vDn)'s pins in #lancer-vtt, it has a bunch of random guides.
 
-Check out the [resources wiki](https://github.com/Eranziel/foundryvtt-lancer/wiki/Resources) for recommended modules and macros.
+Check out the [Recommended Modules](https://github.com/Eranziel/foundryvtt-lancer/wiki/Recommended-Modules) page.
 
 We recommend [Encounter Library](https://www.youtube.com/c/EncounterLibrary/playlists) for a non-Lancer guide to Foundry if you want to learn about everything it can do.
 
