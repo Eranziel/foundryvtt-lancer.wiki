@@ -21,7 +21,7 @@ You can find resources and tips on how to run Lancer on the discord server [Pilo
 ## How do I set up my Foundry Server?
 We recommend checking out [Encounter Library](https://www.encounterlibrary.com/) to start learning about how to configure and run Foundry VTT. They also have basic instructions for players, in case you won't be running the game. You can also find more information over at [Foundry's Knowledge Base](https://foundryvtt.com/kb/) to see more information about Foundry VTT.
 
-You can also check up our [Resources section](https://github.com/Eranziel/foundryvtt-lancer/wiki/Resources) of this wiki to see a list of recommended modules and a few other bits that may make your overall experience better.
+A list of [Recommended Modules](https://github.com/Eranziel/foundryvtt-lancer/wiki/Recommended-Modules) to look at.
 
 [Eravel's Lancer Foundry Guide](https://docs.google.com/document/d/1VoSrsI_RnlDtrmshNWRdTdY5Xl3eB3oxUxEJt1Vqj44/edit?usp=sharing) also has a lot of detailed advice and how-to's.
 
