@@ -39,8 +39,8 @@ Should be compatible with each other and the system as of last time of page edit
 * [Ownership Viewer](https://foundryvtt.com/packages/permission_viewer) - for easier Permission change on actors and items.
 * [PnP](https://foundryvtt.com/packages/pointer) - More customizable pointer and ping module.
 * [PopOut!](https://foundryvtt.com/packages/popout) - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
-* [Resource Icons (v9 only)](https://foundryvtt.com/packages/resource-icons) - to add numerical status icons to tokens, similar to Roll20's functionality.
 * [Show Art](https://foundryvtt.com/packages/token-hud-art-button) - Pull up that fancy PC/NPC art you commissioned, no more low-res portraits!
+* [Status Icon Counters](https://foundryvtt.com/packages/statuscounter/) - add numbers to status icons on tokens, similar to Roll20's functionality.
 * [Tile Scroll](https://foundryvtt.com/packages/tile-scroll) - Scroll, rotate, and repeat tiles over time.
   * [Parallaxia](https://foundryvtt.com/packages/parallaxia) is a v9 equivalent.
 * [Token Action HUD](https://foundryvtt.com/packages/token-action-hud/) - Take most actions without needing to open your Pilot's sheet! Now with dedicated LANCER support.
