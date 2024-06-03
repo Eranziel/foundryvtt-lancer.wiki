@@ -1,4 +1,11 @@
+## [Carousel Combat Tracker](https://foundryvtt.com/packages/combat-tracker-dock)
 
+The system provides integration to show activations and some information, but some of the default settings aren't optimal. The recommended settings are as follows:
+1. Carousel Style: No Carousel - The turn order isn't fixed, so using the carousel options causes awkward jumping
+2. Player Border: Blank - The default option is more fantasy themed, and player actors are already grouped at the beginning.
+3. Show System Icons: Portrait or Both - Ensure that the buttons to activate and deactivate combatants are displayed on the cards.
+
+All other options can be tweaked as you desire.
 
 ## Maestro
 
