@@ -1,5 +1,5 @@
 # Modules
-Below are modules that are highly recommended to enhance your Lancer experience. Note that we can't _guarantee_ compatibility, but anything here has been used by someone playing Lancer at one point.
+Below are modules that may be useful to enhance your Lancer experience. Note that we can't _guarantee_ compatibility, but anything here has been used by someone playing Lancer at one point.
 
 Unless specified otherwise, these should all be available using the Foundry module browser
 
