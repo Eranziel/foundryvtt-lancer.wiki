@@ -41,7 +41,7 @@ These can add shortcuts to various features, add or tweak information displays o
 * [Show Art](https://foundryvtt.com/packages/token-hud-art-button) - Pull up that fancy PC/NPC art you commissioned, no more low-res portraits!
 * [Status Icon Counters](https://foundryvtt.com/packages/statuscounter/) - add numbers to status icons on tokens, similar to Roll20's functionality.
 * [Terrain Height Tools](https://github.com/Wibble199/FoundryVTT-Terrain-Height-Tools) WIP module to quickly paint hexes with specified fill and stroke styles. Does not (yet) work on squares. [Module link](https://github.com/Wibble199/FoundryVTT-Terrain-Height-Tools/releases/download/v0.0.1/module.json)
-* [Token Action HUD Lancer](https://github.com/OKSombre/fvtt-token-action-hud-lancer/) - Adds a floating bar allowing access to actions and utility functions without opening the sheet. Powered by Token Action HUD Core.
+* [Token Action HUD Lancer](https://foundryvtt.com/packages/token-action-hud-lancer) - Adds a floating bar allowing access to actions and utility functions without opening the sheet. Powered by Token Action HUD Core.
 * [Token Tooltip Alt](https://foundryvtt.com/packages/token-tooltip-alt) - Want to see E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
   * [Here](https://github.com/Kuenaimaku/lancer-tta-configs) is a repo with a bunch of demo configs.
   * We have a sample setup [here](https://gist.github.com/Eranziel/c25e66938c4b3328deb56f03ed9a823c)
