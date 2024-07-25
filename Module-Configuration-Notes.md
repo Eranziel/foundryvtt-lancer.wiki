@@ -26,7 +26,7 @@ We have an example set of terrain types that can be imported courtesy of Eleonor
 Simply copy the below data into the Import Terrain Types dialog in the module's terrain configuration.
 
 <details>
-<summary>Example THT Mapping JSON Data</summary>
+<summary>Click to expand: THT Mapping JSON Data</summary>
 <pre>
 [
   {
