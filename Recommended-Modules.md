@@ -40,7 +40,7 @@ These can add shortcuts to various features, add or tweak information displays o
 * [PopOut!](https://foundryvtt.com/packages/popout) - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
 * [Show Art](https://foundryvtt.com/packages/token-hud-art-button) - Pull up that fancy PC/NPC art you commissioned, no more low-res portraits!
 * [Status Icon Counters](https://foundryvtt.com/packages/statuscounter/) - add numbers to status icons on tokens, similar to Roll20's functionality.
-* [Terrain Height Tools](https://foundryvtt.com/packages/terrain-height-tools) Quickly paint hexes or squares with specified fill and stroke styles and calculate line of site with a ruler or LoS checker that automatically finds the optimal points for computing LoS.
+* [Terrain Height Tools](https://foundryvtt.com/packages/terrain-height-tools) Quickly paint hexes or squares with specified fill and stroke styles and calculate line of sight with a ruler or LoS checker that automatically finds the optimal points for computing LoS.
 * [Token Action HUD Lancer](https://foundryvtt.com/packages/token-action-hud-lancer) - Adds a floating bar allowing access to actions and utility functions without opening the sheet. Powered by Token Action HUD Core.
 * [Token Tooltip Alt](https://foundryvtt.com/packages/token-tooltip-alt) - Want to see E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
   * [Here](https://github.com/Kuenaimaku/lancer-tta-configs) is a repo with a bunch of demo configs.
