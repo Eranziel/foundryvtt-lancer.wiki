@@ -19,7 +19,7 @@ It's best to set Hype tracks and Item tracks on a mech directly after it's impor
 
 ## [Terrain Height Tools](https://foundryvtt.com/packages/terrain-height-tools)
 
-We have an example set of terrain types that can be imported courtesy of Eleonor.
+We have an example set of terrain types that can be imported courtesy of [@Eliemer](https://github.com/Eliemer).
 
 ![image](https://github.com/user-attachments/assets/503ce7d2-02d2-4271-a996-50f98636f853)
 
