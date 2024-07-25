@@ -94,7 +94,7 @@ Simply copy the below data into the Import Terrain Types dialog in the module's 
   },
   {
     "id": "6gZmBIMwqNV3WvWW",
-    "name": "Difficult Train",
+    "name": "Difficult Terrain",
     "usesHeight": false,
     "lineType": 1,
     "lineWidth": 4,
