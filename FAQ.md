@@ -53,6 +53,10 @@ For a quick walkthrough, check out the LCP tour in Tour Management.
 
 Ensure you're running Foundry v11.315. The LANCER system isn't available for Foundry v12 yet.
 
+## I use Isometric and when I hover over a token it expands and fills the map.
+
+You'll need to update to the v11 version of the isometric module from [grape_juice's discord](https://discord.gg/467HAfZ).
+
 ## How do I do [insert basic thing]?
 
 Probably worth checking out the [Foundry Knowledge Base](https://foundryvtt.com/kb/).
