@@ -7,7 +7,7 @@
 
 Because Foundry V12 is out, many modules have updates that are for v12 only that will prevent Foundry from automatically to the latest v11 compatible version. If is says an update requires a newer Foundry version, try uninstalling and reinstalling that module. This will grab the latest version compatible with v11.
 
-If a module has a yellow background on its version number, that means it's not marked as compatible with v11 and may no longer be receiving updates. I you have problems, start by disabling these modules and see if the issue goes away.
+If a module has a yellow background on its version number, that means it's not marked as compatible with v11 and may no longer be receiving updates. If you have problems, start by disabling these modules and see if the issue goes away.
 
 More Coming Soon™
 
@@ -56,6 +56,10 @@ Ensure you're running Foundry v11.315. The LANCER system isn't available for Fou
 ## I use Isometric and when I hover over a token it expands and fills the map.
 
 You'll need to update to the v11 version of the isometric module from [grape_juice's discord](https://discord.gg/467HAfZ).
+
+## I need to have Foundry v12 for a different game.
+
+Encounter Library has a video on how to have multiple foundry installs on one computer: [How to Safely Try Foundry Prototypes](https://youtu.be/B74ZAp3xx3o?si=UY53gGpPG9oHR2cg)
 
 ## How do I do [insert basic thing]?
 
