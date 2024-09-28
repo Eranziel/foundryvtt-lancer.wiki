@@ -45,6 +45,7 @@ These can add shortcuts to various features, add or tweak information displays o
 * [Token Tooltip Alt](https://foundryvtt.com/packages/token-tooltip-alt) - Want to see E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
   * [Here](https://github.com/Kuenaimaku/lancer-tta-configs) is a repo with a bunch of demo configs.
   * We have a sample setup [here](https://gist.github.com/Eranziel/c25e66938c4b3328deb56f03ed9a823c)
+* [Quick Insert](https://foundryvtt.com/packages/quick-insert) - quickly search for items, actors, classes, anything you can insert into a scene or sheet.
 
 ## Audio/Visual Effects
 
