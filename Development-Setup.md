@@ -14,7 +14,7 @@ npm clean-install
 To update Node.js, you can follow [this guide](https://phoenixnap.com/kb/update-node-js-version). Version 18 is the minimum requirement and can be confirmed by using the command `node -v`.
 
 ### Link
-In order for the project's build task to update the system files in your Foundry instance, you need to link the project's `dist` directory to your Foundry data directory (the one containing Config, Data, and Logs). This can be done automatically by `gulp`. To do so, edit `foundryconfig.json` with the path to your Foundry data directory, then run the `link` script:
+In order for the project's build task to update the system files in your Foundry instance, you need to link the project's `dist` directory to your [Foundry data directory](https://foundryvtt.com/article/user-data/) (the one containing Config, Data, and Logs). This can be done automatically by `gulp`. To do so, edit `foundryconfig.json` with the path to your Foundry data directory, then run the `link` script:
 ```bash
 gulp link
 # or
