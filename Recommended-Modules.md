@@ -3,7 +3,7 @@ Below are modules that may be useful to enhance your Lancer experience. Note tha
 
 Unless specified otherwise, these should all be available using the Foundry module browser
 
-Originally based off a list Flintwyrm put together in [PilotNET](https://discord.gg/DWv5xYZRvf), with a few additions.
+Originally based off a list Flintwyrm put together in [PilotNET](https://discord.gg/DWv5xYZRvf), updated and curated since.
 
 In alphabetical order, not merit-based.
 
@@ -53,6 +53,7 @@ Eye and ear candy.  Some of these have involved setups that may require more pre
 
 * [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice) - so you have 3d Dice that Roll on the screen
 * [FXMaster](https://foundryvtt.com/packages/fxmaster) - for weather and filter Effects.
+* [Lancer Combat Banner](https://foundryvtt.com/packages/lancer-combat-banner) - shows a banner across the screen at the start of each combatant's turn.
 * [Lancer QoL](https://foundryvtt.com/packages/csm-lancer-qol) - a wide array of quality of life improvements and automation, including visual FX for a few common statuses. Check out the module's page and wiki for more details on its features.
 * [Lancer Weapon FX](https://foundryvtt.com/packages/lancer-weapon-fx) - automatically adds weapon attack animations for all official Massif content.
 * [Less Fog](https://foundryvtt.com/packages/lessfog) - so Fog of war is not just black and players can see explored area in the map.
