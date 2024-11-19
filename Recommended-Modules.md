@@ -53,6 +53,7 @@ Eye and ear candy.  Some of these have involved setups that may require more pre
 
 * [Dice So Nice!](https://foundryvtt.com/packages/dice-so-nice) - so you have 3d Dice that Roll on the screen
 * [FXMaster](https://foundryvtt.com/packages/fxmaster) - for weather and filter Effects.
+* [Lancer QoL](https://foundryvtt.com/packages/csm-lancer-qol) - a wide array of quality of life improvements and automation, including visual FX for a few common statuses. Check out the module's page and wiki for more details on its features.
 * [Lancer Weapon FX](https://foundryvtt.com/packages/lancer-weapon-fx) - automatically adds weapon attack animations for all official Massif content.
 * [Less Fog](https://foundryvtt.com/packages/lessfog) - so Fog of war is not just black and players can see explored area in the map.
 * [Maestro](https://foundryvtt.com/packages/maestro) - allows for sound effects on item usage and turn start ([see notes](https://github.com/Eranziel/foundryvtt-lancer/wiki/Module-Configuration-Notes#Maestro)).
