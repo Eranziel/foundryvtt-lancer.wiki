@@ -30,6 +30,7 @@ These can add shortcuts to various features, add or tweak information displays o
   * [Here](https://github.com/Kuenaimaku/lancer-bar-brawl-configs) is a repo with a bunch of brawl configs.
 * [Combat Booster](https://foundryvtt.com/packages/combatbooster) - Mark whose turn it currently is, among other features. Works well with Lancer Initiative.
   * Alternatively, [Monk's Combat Marker](https://foundryvtt.com/packages/monks-combat-marker) and/or [Monk's Combat Details](https://foundryvtt.com/packages/monks-combat-details)
+* [Combat Tracker Effect Tooltips](https://foundryvtt.com/packages/ct-effect-tooltips) - shows a tooltip when hovering over an effect icon in the combat tracker.
 * [Chat Portrait](https://foundryvtt.com/packages/chat-portrait) - so that the picture of the PC and NPC show up with roll and chat messages. 
 * [Dice Tray](https://foundryvtt.com/packages/dice-calculator) - to have buttons to roll dice instead of typing a function
 * [Elevation Ruler](https://foundryvtt.com/packages/elevationruler) - Show how far you've dragged your tokens, and even indicate if you're going over your speed!
