@@ -10,7 +10,7 @@ In alphabetical order, not merit-based.
 Should be compatible with each other and the system as of last time of page edit.
 
 ## Highly recommended
-* [Token Border Supplements](https://foundryvtt.com/packages/hex-size-support/) - provides options to offset token art (useful for square and gridless too!), tweaking token border size & colour, and flipping the orientation of even-sized tokens.
+* [Token Border Supplements](https://foundryvtt.com/packages/hex-size-support/) - provides options to offset token art, tweaking token border size & colour, and flipping the orientation of even-sized tokens on hex grids.
 
 ## Narrative Clocks
 
