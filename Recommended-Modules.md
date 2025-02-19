@@ -1,2 +1,2 @@
-- [Recommended Modules for Foundry v11](Recommended-Modules-(v11))
-- [Recommended Modules for Foundry v12](Recommended-Modules-(v12))
+- [For Foundry v11](Recommended-Modules-(v11))
+- [For Foundry v12](Recommended-Modules-(v12))
