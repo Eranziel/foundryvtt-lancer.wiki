@@ -53,8 +53,8 @@ These can add shortcuts to various features, add or tweak information displays o
 * [Show Art](https://foundryvtt.com/packages/token-hud-art-button) - Pull up that fancy PC/NPC art you commissioned, no more low-res portraits!
 * [Status Icon Counters](https://foundryvtt.com/packages/statuscounter/) - add numbers to status icons on tokens, similar to Roll20's functionality.
 * [Terrain Height Tools](https://foundryvtt.com/packages/terrain-height-tools) Quickly paint hexes or squares with specified fill and stroke styles and calculate line of sight with a ruler or LoS checker that automatically finds the optimal points for computing LoS.
-<!-- TODO: Restore when it updates to TAH 2.x and foundry v12
-* [Token Action HUD Lancer](https://foundryvtt.com/packages/token-action-hud-lancer) - Adds a floating bar allowing access to actions and utility functions without opening the sheet. Powered by Token Action HUD Core. -->
+* [Token Action HUD Lancer](https://foundryvtt.com/packages/token-action-hud-lancer) - Adds a floating bar allowing access to actions and utility functions without opening the sheet. Powered by Token Action HUD Core.
+  * **NOTE**: TAH Lancer currently requires Token Action HUD Core to be locked at v1.5.7. ([Manifest URL](https://github.com/Larkinabout/fvtt-token-action-hud-core/releases/download/1.5.7/module.json)). TAH Lancer will not work with TAH Core 2.0+.
 * [Token Tooltip Alt](https://foundryvtt.com/packages/token-tooltip-alt) - Want to see E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
   * [Here](https://github.com/Kuenaimaku/lancer-tta-configs) is a repo with a bunch of demo configs.
   * We have a sample setup [here](https://gist.github.com/Eranziel/c25e66938c4b3328deb56f03ed9a823c)
