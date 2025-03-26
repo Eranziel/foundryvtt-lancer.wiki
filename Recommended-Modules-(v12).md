@@ -22,12 +22,23 @@ These are the recommended modules for using narrative progress clocks. They each
 <!-- TODO: Remove or replace when it or Progress Clocks updates to support v12
 * [Lancer Clocks](https://foundryvtt.com/packages/lancer-clocks) - Uses actors that can be placed as tokens on the map -->
 
+## Game Mechanics
+
+* [LANCER Alternative Structure](https://foundryvtt.com/packages/lancer-alt-structure) - replaces the core rules structure/stress tables with those from Maria Lopez's alternatives.
+
 ## UI/UX Tweaks
 
 These can add shortcuts to various features, add or tweak information displays or add new UI elements
 
+* [Anarchist Overlay](https://github.com/szymon-baranczyk/anarchist-overlay) - Allows for arbitrary HTML to be rendered above the canvas. For example, generating a mission briefing-like text crawl. [Manifest URL](https://github.com/reynevan24/anarchist-overlay/releases/latest/download/module.json).
+* [Annoying's Lancer Alternative Sheets](https://foundryvtt.com/packages/lancer-alternative-sheets) - Excellent alternative actor sheets, so far for Mechs and NPCs.
 * [Bar Brawl](https://foundryvtt.com/packages/barbrawl) - Customize your token's bars to your heart's content!
   * [Here](https://github.com/Kuenaimaku/lancer-bar-brawl-configs) is a repo with a bunch of brawl configs.
+* [Carousel Combat Tracker](https://foundryvtt.com/packages/combat-tracker-dock) - Add a carousel-style initiative tracker across the top of the screen. Very configurable. Recommended settings for Lancer:
+  * Carousel Style: No Carousel
+  * Show System Icons: Portrait (this adds turn-activation buttons to the carousel cards)
+  * Player Border: If you don't like the decoration below player portraits in the carousel, delete the value of this setting
+  * In the standard combat configuration (cog button on combat tab), set Tracked Resource to `hp.value` and Tracked Resource 2 to `heat.value`.
 * [Combat Booster](https://foundryvtt.com/packages/combatbooster) - Mark whose turn it currently is, among other features. Works well with Lancer Initiative.
   * Alternatively, [Monk's Combat Marker](https://foundryvtt.com/packages/monks-combat-marker) and/or [Monk's Combat Details](https://foundryvtt.com/packages/monks-combat-details)
 * [Combat Tracker Effect Tooltips](https://foundryvtt.com/packages/ct-effect-tooltips) - shows a tooltip when hovering over an effect icon in the combat tracker.
@@ -36,12 +47,12 @@ These can add shortcuts to various features, add or tweak information displays o
 * [Elevation Ruler](https://foundryvtt.com/packages/elevationruler) - Show how far you've dragged your tokens, and even indicate if you're going over your speed!
   * [Lancer Ruler Integration](https://foundryvtt.com/packages/lancer-speed-provider) - Adds movement range info to elevation ruler.  Accounts for boost from overcharge as well as status conditions that affect movement.
   * [Terrain Mapper](https://foundryvtt.com/packages/terrainmapper) - Use Scene Regions to indicate elevation and difficult terrain
+* [Grid-Aware Auras](https://foundryvtt.com/packages/grid-aware-auras) - Attach auras to tokens which obey grid sizes. Very configurable.
 * [Ownership Viewer](https://foundryvtt.com/packages/permission_viewer) - for easier Permission change on actors and items.
 * [PopOut!](https://foundryvtt.com/packages/popout) - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
 * [Show Art](https://foundryvtt.com/packages/token-hud-art-button) - Pull up that fancy PC/NPC art you commissioned, no more low-res portraits!
 * [Status Icon Counters](https://foundryvtt.com/packages/statuscounter/) - add numbers to status icons on tokens, similar to Roll20's functionality.
-<!-- TODO: Restore when it updates to v12
-* [Terrain Height Tools](https://foundryvtt.com/packages/terrain-height-tools) Quickly paint hexes or squares with specified fill and stroke styles and calculate line of sight with a ruler or LoS checker that automatically finds the optimal points for computing LoS. -->
+* [Terrain Height Tools](https://foundryvtt.com/packages/terrain-height-tools) Quickly paint hexes or squares with specified fill and stroke styles and calculate line of sight with a ruler or LoS checker that automatically finds the optimal points for computing LoS.
 <!-- TODO: Restore when it updates to TAH 2.x and foundry v12
 * [Token Action HUD Lancer](https://foundryvtt.com/packages/token-action-hud-lancer) - Adds a floating bar allowing access to actions and utility functions without opening the sheet. Powered by Token Action HUD Core. -->
 * [Token Tooltip Alt](https://foundryvtt.com/packages/token-tooltip-alt) - Want to see E-Def, Evasion and more by just hovering over a token? Now you can! Fully configurable to meet your needs.
