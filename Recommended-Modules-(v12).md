@@ -75,4 +75,4 @@ Eye and ear candy.  Some of these have involved setups that may require more pre
 * [Wall Height](https://foundryvtt.com/packages/wall-height) - for messing with line of sight.
 
 ## Localization
-* [Lancer Compendium 繁體中文化](https://foundryvtt.com/packages/lancer-compendium-zhtw) zh-tw, includes Babele support for compendium data.
+* [Lancer Compendium 繁體中文化](https://foundryvtt.com/packages/lancer-compendium-zhtw) - zh-tw, includes Babele support for compendium data.
