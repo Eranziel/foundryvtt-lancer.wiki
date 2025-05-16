@@ -73,3 +73,6 @@ Eye and ear candy.  Some of these have involved setups that may require more pre
 * [Less Fog](https://foundryvtt.com/packages/lessfog) - so Fog of war is not just black and players can see explored area in the map.
 * [Tile Scroll](https://foundryvtt.com/packages/tile-scroll) - Scroll, rotate, and repeat tiles over time. Useful for vehicle maps.
 * [Wall Height](https://foundryvtt.com/packages/wall-height) - for messing with line of sight.
+
+## Localization
+* [Lancer Compendium 繁體中文化](https://foundryvtt.com/packages/lancer-compendium-zhtw) zh-tw, includes Babele support for compendium data.
