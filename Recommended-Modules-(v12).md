@@ -48,6 +48,7 @@ These can add shortcuts to various features, add or tweak information displays o
   * [Lancer Ruler Integration](https://foundryvtt.com/packages/lancer-speed-provider) - Adds movement range info to elevation ruler.  Accounts for boost from overcharge as well as status conditions that affect movement.
   * [Terrain Mapper](https://foundryvtt.com/packages/terrainmapper) - Use Scene Regions to indicate elevation and difficult terrain
 * [Grid-Aware Auras](https://foundryvtt.com/packages/grid-aware-auras) - Attach auras to tokens which obey grid sizes. Very configurable.
+* [Lancer Communicator](https://foundryvtt.com/packages/lancer-communicator) - Display messages in a pop-up window with portrait, like an in-narrative communication notification.
 * [Ownership Viewer](https://foundryvtt.com/packages/permission_viewer) - for easier Permission change on actors and items.
 * [PopOut!](https://foundryvtt.com/packages/popout) - Pop out any sheet into its own window. Essential for anyone who wants to use multiple screens!
 * [Quick Status Select](https://discord.com/channels/426286410496999425/760966283545673730/1355339649371078656) - This adds a text input box to the token status menu to quickly filter which ones are visible. A v12 fork from Emmi is available by using this manifest URL: https://github.com/tw-blob/qss/releases/latest/download/module.json
