@@ -3,9 +3,9 @@
 ## Migrating from Foundry v10 / Lancer v1.6
 
 > [!CAUTION] 
-> When updating from Foundry v10, make sure to uninstall v10 before installing v11.
+> When updating from Foundry v10 or v11, make sure to uninstall the previous version before installing v12.
 
-Because Foundry V12 is out, many modules have updates that are for v12 only that will prevent Foundry from automatically to the latest v11 compatible version. If is says an update requires a newer Foundry version, try uninstalling and reinstalling that module. This will grab the latest version compatible with v11.
+Because Foundry V13 is out, many modules have updates that are for v13 only that will prevent Foundry from automatically to the latest v12 compatible version. If is says an update requires a newer Foundry version, try uninstalling and reinstalling that module. This will grab the latest version compatible with v12.
 
 If a module has a yellow background on its version number, that means it's not marked as compatible with v11 and may no longer be receiving updates. If you have problems, start by disabling these modules and see if the issue goes away.
 
@@ -29,19 +29,6 @@ After importing an lcp with npc data, the Premade NPCs compendium will have a ba
 
 If you want to build them from scratch, check out the [brief guide here](https://github.com/Eranziel/foundryvtt-lancer/wiki#creating-npcs).
 
-## How do I set up hexes?
-
-Use the [Hex Size Support](https://foundryvtt.com/packages/hex-size-support/) module. After installing, make sure it's enabled for your world.
-
-More details can be found on [the HSS page](https://github.com/BoltsJ/hex-size-support/blob/v3.2/README.md).
-
-## I want to use complex maps with multiple levels!
-
-There are several great modules for that that do slightly different things:
-
- - [Multilevel Tokens](https://foundryvtt.com/packages/multilevel-tokens)
- - [Levels](https://foundryvtt.com/packages/levels)
- - [Monk's Active Tile Triggers](https://foundryvtt.com/packages/monks-active-tiles)
 
 ## Where's all my data to build NPCs and players?
 
@@ -51,15 +38,23 @@ For a quick walkthrough, check out the LCP tour in Tour Management.
 
 ## I can't find the LANCER system in the foundry system installer?
 
-Ensure you're running Foundry v11.315. The LANCER system isn't available for Foundry v12 yet.
+Ensure you're running Foundry v12.343. The LANCER system isn't available for Foundry v13 yet.
 
 ## I use Isometric and when I hover over a token it expands and fills the map / [insert other Isometric issue].
 
-You'll need to update to the v11 version of the isometric module from [grape_juice's discord](https://discord.gg/467HAfZ).
+You'll need to update to the v12 version of the isometric module from [grape_juice's discord](https://discord.gg/467HAfZ).
 
-## I need to have Foundry v12 for a different game.
+## I need to have Foundry v13 for a different game.
 
 Encounter Library has a video on how to have multiple foundry installs on one computer: [How to Safely Try Foundry Prototypes](https://youtu.be/B74ZAp3xx3o?si=UY53gGpPG9oHR2cg)
+
+## I want to use complex maps with multiple levels!
+
+There are several great modules for that that do slightly different things:
+
+ - [Multilevel Tokens](https://foundryvtt.com/packages/multilevel-tokens)
+ - [Levels](https://foundryvtt.com/packages/levels)
+ - [Monk's Active Tile Triggers](https://foundryvtt.com/packages/monks-active-tiles)
 
 ## How do I do [insert basic thing]?
 
