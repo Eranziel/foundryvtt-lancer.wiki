@@ -1,26 +1,20 @@
-Development prerequisites are `npm` and `gulp`. Updating to the latest version of Node.js is also recommended.
+Development prerequisites are `npm` and the [FoundryVTT cli](https://github.com/foundryvtt/foundryvtt-cli?tab=readme-ov-file) (`@foundryvtt/foundryvtt-cli`)
 
 This guide is written with Linux in mind, although most steps are similar on Windows.
 
 First, ensure you have `npm` installed. There are a few ways to do this, [here's a handy guide for Debian based Linux](https://github.com/nodesource/distributions/blob/master/README.md#installation-instructions).
 
-Install packages and, optionally, `gulp`
+Install packages and, optionally, `fvtt`
 
 ```bash
-npm install -g gulp-cli # Optional
+npm install -g @foundryvtt/foundryvtt-cli # Optional
 npm clean-install
 ```
 
 To update Node.js, you can follow [this guide](https://phoenixnap.com/kb/update-node-js-version). Version 18 is the minimum requirement and can be confirmed by using the command `node -v`.
 
 ### Link
-In order for the project's build task to update the system files in your Foundry instance, you need to link the project's `dist` directory to your [Foundry data directory](https://foundryvtt.com/article/user-data/) (the one containing Config, Data, and Logs). This can be done automatically by `gulp`. To do so, edit `foundryconfig.json` with the path to your Foundry data directory, then run the `link` script:
-```bash
-gulp link
-# or
-npm run link
-```
-(If this fails, you may first have to run the build process once.)
+In order for the project's build task to update the system files in your Foundry instance, you need to link the project's `dist` directory to your [Foundry data directory](https://foundryvtt.com/article/user-data/) (the one containing Config, Data, and Logs). The npm install will attempt to do this automatically based on your foundry cli configuration. The linking script can be rerun using `npm run link`. If this fails, you may not have your data directory set in the cli configuration, or the data directory may not exist yet.
 
 #### Linking on Windows 
 
@@ -42,24 +36,18 @@ Once you have your import process set up, you're ready to build.
 To compile once, use the `build` script:
 
 ```bash
-gulp build
-# or
 npm run build
 ```
 
 To compile whenever a file changes, use the `watch` script:
 
 ```bash
-gulp watch
-# or
 npm run watch
 ```
 
 To see all the tasks, use
 
 ```bash
-gulp -T
-# or
 npm run
 ```
 
@@ -71,8 +59,6 @@ Once the system is built and linked, you can use the development server provided
 To launch the server, make sure Foundry is running, then use
 
 ```bash
-gulp serve
-# or
 npm run serve
 ```
 
