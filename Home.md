@@ -25,10 +25,14 @@ A list of [Recommended Modules](https://github.com/Eranziel/foundryvtt-lancer/wi
 
 [Eravel's Lancer Foundry Guide](https://docs.google.com/document/d/1VoSrsI_RnlDtrmshNWRdTdY5Xl3eB3oxUxEJt1Vqj44/edit?usp=sharing), though outdated, also has a lot of detailed advice and how-to's.
 
-## Basic Setup
+## First Time Setup
+Install the latest stable release of **Foundry version 13**. See [this guide](https://foundryvtt.com/article/installation/).
+
+Open Foundry, install the Lancer system, and create a new world. The system should prompt you to build the compendium. This **does not** import NPC data - you have to do that yourself. Download the "Core NPC LCP for old.compcon.app" from [Lancer's Itch page](https://massif-press.itch.io/corebook-pdf). Load that into your Foundry with the Compendium Manager.
+
 You will need to create the scenes in which your the combat encounters will take place in, as well as character sheets (actors) for your players as well as for the NPCs.
 
-:warning: If your players are gonna sync their characters to Foundry, give your players permission to **"Create Actors"** or they won't be able to import from Comp/Con correctly.
+:warning: to give your players the ability to sync their own characters to Foundry, give them permission to **"Create Actors"** or they won't be able to import from Comp/Con directly.
 
 ## Creating Actors
 There are 4 types of actors on Lancer for Foundry VTT.
@@ -66,7 +70,7 @@ There are 4 types of actors on Lancer for Foundry VTT.
 ![](https://i.imgur.com/MHBpaLD.png)
 ![](https://i.imgur.com/lOHRyy2.png)
 
-7. You can define the tier of the npc directly on it's sheet, on the top left.
+7. You can define the tier of the npc directly on its sheet, on the top left.
 
 8. For optional features, you can click on the npc's class or template. This will open it's list of features, from which you can drag the ones you need back to the sheet.
 
