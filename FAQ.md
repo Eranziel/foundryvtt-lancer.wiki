@@ -38,13 +38,13 @@ For a quick walkthrough, check out the LCP tour in Tour Management.
 
 ## I can't find the LANCER system in the foundry system installer?
 
-Ensure you're running Foundry v12.343. The LANCER system isn't available for Foundry v13 yet.
+Ensure you're running Foundry v13. The LANCER system isn't available for Foundry v14 yet. If you installed v14, you need to uninstall it before installing v13.
 
 ## I use Isometric and when I hover over a token it expands and fills the map / [insert other Isometric issue].
 
-You'll need to update to the v12 version of the isometric module from [grape_juice's discord](https://discord.gg/467HAfZ).
+You'll need to update to the latest version of the isometric module from [grape_juice's discord](https://discord.gg/467HAfZ).
 
-## I need to have Foundry v13 for a different game.
+## I need to have Foundry v14 for a different game.
 
 Encounter Library has a video on how to have multiple foundry installs on one computer: [How to Safely Try Foundry Prototypes](https://youtu.be/B74ZAp3xx3o?si=UY53gGpPG9oHR2cg)
 
