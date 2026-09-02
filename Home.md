@@ -42,42 +42,49 @@ There are 4 types of actors on Lancer for Foundry VTT.
 - **NPCs** - Create one of these for every type of enemies your players will be facing. These use the NPC creation rules on the GM's Section of the book. You can drag and drop classes, templates and traits from the compendium to fill these.
 
 ### Creating NPCs
-[See the GIF of creating an NPC here](https://thumbs.gfycat.com/CandidHalfAnemoneshrimp-mobile.mp4), or
+
+Creating an NPC in Foundry is a matter of dragging and dropping items from the compendiums onto an NPC actor. It takes less than 3 minutes each.
+
+:warning: **You must import an NPC LCP** in order for the NPC compendiums to have any contents. :warning:
+
 <details>
-<summary>Follow these 9 steps to create your NPCs in Foundry. Takes less than 3 minutes each.</summary>
+<summary>There is a tour in Foundry explaining NPC creation, accessible from the Tour Management window (expand for screenshot).</summary>
+<img width="1134" height="717" alt="image" src="https://github.com/user-attachments/assets/d3f16150-2560-4a01-a877-66da32a2c935" />
+</details>
+
+<details>
+<summary>Alternatively, follow this walkthrough.</summary>
 
 ***
 
 1. Click on the **"Compendium Packs"** icon on the top right menu
 
-![](https://i.imgur.com/mQJJsl8.png)
+<img width="144" height="530" alt="image" src="https://github.com/user-attachments/assets/091b935f-1f4e-4afd-b36e-acf2aec8c598" />
 
-2. Scroll down on the compendium's list and click on the **"NPC Class"** and **"NPC Template"** to open them.
+2. Scroll down on the compendiums list and click on **"NPC Items"** to open the compendium.
 
-![](https://i.imgur.com/UjLTAwA.png)
+<img width="720" height="775" alt="image" src="https://github.com/user-attachments/assets/86e593aa-4194-4a5b-9586-dc03ee47314d" />
 
-3. Click on the **"Actors Directory"** on the top right menu
+3. Click on the **"Actors"** tab of the right sidebar.
 
-![](https://i.imgur.com/a5qghc9.png)
+<img width="367" height="202" alt="image" src="https://github.com/user-attachments/assets/772c976b-55f0-4683-9bd9-c0fa251e5113" />
 
-4. Click on the **"Create New Actor"** button just below the icons.
-5. Give it a **name** and select the **"npc"** option for it's **type**.
+4. Click on the **"Create Actor"** button at the top.
+5. Give it a **name** and select the **"NPC"** option for it's **Type**.
 
-![](https://i.imgur.com/aNb6s35.png)
+<img width="717" height="358" alt="image" src="https://github.com/user-attachments/assets/421a6b99-970c-4ab4-ac6b-3196dbe290a9" />
 
 6. Click and drag the desired class and template to the sheet. This will fill the sheet with the base stats, systems, traits and weapons.
 
-![](https://i.imgur.com/MHBpaLD.png)
-![](https://i.imgur.com/lOHRyy2.png)
+<img width="1185" height="847" alt="image" src="https://github.com/user-attachments/assets/5ccb70f6-bfc2-47e1-b824-f365622554e1" />
+<img width="1185" height="847" alt="image" src="https://github.com/user-attachments/assets/b1c59482-c068-45d6-8845-0d3f331d077b" />
 
 7. You can define the tier of the npc directly on its sheet, on the top left.
 
 8. For optional features, you can click on the npc's class or template. This will open it's list of features, from which you can drag the ones you need back to the sheet.
 
-![](https://i.imgur.com/zb52pAJ.png)
+<img width="1332" height="886" alt="image" src="https://github.com/user-attachments/assets/6c3b3c17-70d5-41c0-9712-2de32739e2b3" />
 
-9. In case you need to customize the npc's stats, you may open it's class and make the necessary changes. Don't worry, it'll not affect the compendium.
-
-![](https://i.imgur.com/Zm9ezqX.png)
+9. In case you need to customize the npc's stats, you may open it's class and make the necessary changes. Don't worry, it will only affect this actor and will not affect the compendium.
 
 </details>
