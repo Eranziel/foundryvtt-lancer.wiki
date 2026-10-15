@@ -14,3 +14,13 @@ Targeting tokens allows for greater configuration in the HUD, and targets can be
 ![](https://i.imgur.com/fAZ3ZTv.gif)
 
 If the weapon has AOE ranges, buttons to place corresponding templates are in the HUD title bar. Placing these templates will target tokens they cover, except the originator. Notice above that the shredder drone at the center of the burst does not get targeted.
+
+# Damage Flow - w.i.p.
+
+# Automation Flows - w.i.p.
+
+## Burn - w.i.p.
+
+## Structure Damage - w.i.p.
+
+## Stress Damage - w.i.p.
