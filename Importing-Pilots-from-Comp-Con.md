@@ -61,20 +61,6 @@ Choose **“Import From Share Code”**, then paste the Share Code into the box 
 
 </details>
 
-## Logging in to your Comp/Con account in Foundry
-
-<details>
-<summary>ℹ️ If players are going to import their own pilots, they will need need the **“Create New Actors”** permission in Foundry's permission configuration in order to create Mechs and Deployables.</summary>
-
-![](https://i.imgur.com/6hhq6QH.png)
-</details>
-
-Go to the **“Game Settings”** sidebar tab and click the **“Comp/Con Login”** button.  
-![](https://i.imgur.com/CaseZUD.png)
-
-Enter the email you use for Comp/Con and your Comp/Con password into the form and click the **“Login”** button.  
-![](https://i.imgur.com/L78IXes.png)
-
 ## Importing a pilot from Comp/Con to Foundry
 
 **⚠️ Make sure to import all LCPs used before importing a pilot ⚠️**  
